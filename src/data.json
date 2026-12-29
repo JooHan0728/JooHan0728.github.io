@@ -1,0 +1,3832 @@
+{
+ "version": 1,
+ "as_of": "2026.12.11",
+ "page_title": {
+  "ko": "성주한 교수 · 창신대학교 부동산경영학과",
+  "en": "Joo Han Sung · Department of Real Estate Management, Changshin University"
+ },
+ "profile": {
+  "name": {
+   "ko": "성주한",
+   "en": "Joo Han Sung"
+  },
+  "brand_affil": {
+   "ko": "창신대학교 부동산경영학과",
+   "en": "Department of Real Estate Management, Changshin University"
+  },
+  "position": {
+   "ko": "창신대학교 부동산경영학과 교수 · 부동산도시융합연구소장",
+   "en": "Professor, Department of Real Estate Management, Changshin University · Director, Real Estate and Urban Convergence Research Institute"
+  },
+  "intro": {
+   "ko": "주택 가격과 전·월세, 세제와 대출 규제가 시장에 미치는 영향을 패널·시계열 모형으로 분석합니다. 창원을 비롯한 경남 지역 주택시장을 오래 들여다보았고, 최근에는 임차인의 보증금 불안과 프롭테크 기반 자산관리 플랫폼을 연구하고 있습니다.",
+   "en": "I study how housing prices, jeonse and monthly rents, taxation and lending regulations shape the housing market, using panel and time-series models. I have long followed the housing markets of Changwon and the wider Gyeongnam region, and my recent work focuses on tenants' deposit insecurity and proptech-based asset management platforms."
+  },
+  "facts": [
+   {
+    "label": {
+     "ko": "연구분야",
+     "en": "Research areas"
+    },
+    "value": {
+     "ko": "부동산자산관리 · 부동산투자 · 부동산시장분석",
+     "en": "Real estate asset management · Real estate investment · Real estate market analysis"
+    }
+   },
+   {
+    "label": {
+     "ko": "학위",
+     "en": "Degree"
+    },
+    "value": {
+     "ko": "건국대학교 부동산학박사",
+     "en": "Ph.D. in Real Estate, Konkuk University"
+    }
+   },
+   {
+    "label": {
+     "ko": "담당과목",
+     "en": "Courses"
+    },
+    "value": {
+     "ko": "부동산학개론, 부동산학원론, 부동산시장분석론, 부동산투자론, 부동산금융론, 부동산자산관리론, 부동산개발연구, 부동산계량분석, 부동산빅데이터분석",
+     "en": "Introduction to Real Estate, Principles of Real Estate, Real Estate Market Analysis, Real Estate Investment, Real Estate Finance, Real Estate Asset Management, Real Estate Development, Real Estate Econometrics, Real Estate Big Data Analysis"
+    }
+   }
+  ],
+  "facts_label_width": {
+   "ko": 80,
+   "en": 120
+  },
+  "photo": "assets/photo.jpg",
+  "photo_alt": {
+   "ko": "성주한 교수 사진",
+   "en": "Portrait of Joo Han Sung"
+  }
+ },
+ "credentials": [
+  {
+   "code": "CCIM",
+   "date": "2015.11",
+   "org": "CCIM Institute",
+   "name": {
+    "ko": "국제상업용부동산투자분석사",
+    "en": "Certified Commercial Investment Member"
+   },
+   "logo": "assets/logos/ccim.svg",
+   "logo_alt": {
+    "ko": "CCIM Institute 마크",
+    "en": "CCIM Institute logo"
+   }
+  },
+  {
+   "code": "CPM",
+   "date": "2017.03",
+   "org": "IREM",
+   "name": {
+    "ko": "국제부동산자산관리사",
+    "en": "Certified Property Manager"
+   },
+   "logo": "assets/logos/cpm.png",
+   "logo_alt": {
+    "ko": "CPM 마크",
+    "en": "CPM logo"
+   }
+  },
+  {
+   "code": "CIPS",
+   "date": "2021.07",
+   "org": "NAR",
+   "name": {
+    "ko": "국제부동산전문가",
+    "en": "Certified International Property Specialist"
+   },
+   "logo": "assets/logos/cips.png",
+   "logo_alt": {
+    "ko": "CIPS 마크",
+    "en": "CIPS logo"
+   }
+  },
+  {
+   "code": "MRICS",
+   "date": "2023.08",
+   "org": "RICS",
+   "name": {
+    "ko": "영국감정평가사",
+    "en": "Member of the Royal Institution of Chartered Surveyors"
+   },
+   "logo": "assets/logos/rics.png",
+   "logo_alt": {
+    "ko": "RICS 마크",
+    "en": "RICS logo"
+   }
+  },
+  {
+   "code": "CRS",
+   "date": "2023.12",
+   "org": "NAR",
+   "name": {
+    "ko": "공인주거전문가",
+    "en": "Certified Residential Specialist"
+   },
+   "logo": "assets/logos/crs.png",
+   "logo_alt": {
+    "ko": "CRS 마크",
+    "en": "CRS logo"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "id": "cv",
+   "title": {
+    "ko": "이력",
+    "en": "CV"
+   },
+   "nav": {
+    "ko": "이력",
+    "en": "CV"
+   },
+   "blocks": [
+    {
+     "type": "group",
+     "title": {
+      "ko": "학력",
+      "en": "Education"
+     },
+     "rows": [
+      {
+       "d": "Ph.D.",
+       "t": {
+        "ko": "건국대학교 일반대학원 부동산학과 · **부동산학박사**",
+        "en": "Department of Real Estate, Graduate School, Konkuk University · **Ph.D. in Real Estate**"
+       },
+       "s": {
+        "ko": "부동산기업경영전공",
+        "en": "Major in Real Estate Business Management"
+       }
+      },
+      {
+       "d": "M.A.",
+       "t": {
+        "ko": "건국대학교 일반대학원 부동산학과 · **행정학석사**",
+        "en": "Department of Real Estate, Graduate School, Konkuk University · **M.A. in Public Administration**"
+       },
+       "s": {
+        "ko": "부동산기업경영전공",
+        "en": "Major in Real Estate Business Management"
+       }
+      },
+      {
+       "d": "B.A.",
+       "t": {
+        "ko": "강남대학교 사회과학대학 부동산학과 · **행정학사**",
+        "en": "Department of Real Estate, College of Social Sciences, Kangnam University · **B.A. in Public Administration**"
+       }
+      },
+      {
+       "d": {
+        "ko": "고교",
+        "en": "High school"
+       },
+       "t": {
+        "ko": "서울고등학교",
+        "en": "Seoul High School"
+       }
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "title": {
+      "ko": "국내 자격 · 국가공인",
+      "en": "Korean certifications · Nationally accredited"
+     },
+     "rows": []
+    },
+    {
+     "type": "panel",
+     "groups": [
+      {
+       "head": {
+        "ko": "유효",
+        "en": "Current"
+       },
+       "count_unit": {
+        "ko": "종",
+        "en": ""
+       },
+       "rows": [
+        {
+         "d": "2026.09",
+         "t": {
+          "ko": "원격교육전문가 1급",
+          "en": "Distance Education Specialist, Level 1"
+         },
+         "s": {
+          "ko": "한국자격검정평가진흥원",
+          "en": "Korea Qualification Assessment Promotion Institute"
+         }
+        },
+        {
+         "d": "2025.11",
+         "t": {
+          "ko": "재난안전지도사",
+          "en": "Disaster Safety Instructor"
+         },
+         "s": {
+          "ko": "한국산업교육원",
+          "en": "Korea Industrial Education Institute"
+         }
+        },
+        {
+         "d": "2025.10",
+         "t": {
+          "ko": "교육심리상담사",
+          "en": "Educational Psychology Counselor"
+         },
+         "s": {
+          "ko": "한국산업교육원",
+          "en": "Korea Industrial Education Institute"
+         }
+        },
+        {
+         "d": "2023.12",
+         "t": {
+          "ko": "토지권리분석사",
+          "en": "Land Title Analyst"
+         },
+         "s": {
+          "ko": "한국토지연구원",
+          "en": "Korea Land Research Institute"
+         }
+        },
+        {
+         "d": "2023.12",
+         "t": {
+          "ko": "슘페터 창업디렉터 1급",
+          "en": "Schumpeter Startup Director, Level 1"
+         }
+        },
+        {
+         "d": "2023.11",
+         "t": {
+          "ko": "데이터분석 준전문가 ADsP (국가공인)",
+          "en": "Advanced Data Analytics Semi-Professional ADsP (nationally accredited)"
+         }
+        },
+        {
+         "d": "2023.05",
+         "t": {
+          "ko": "무인동력비행장치 4종 (무인멀티콥터)",
+          "en": "Unmanned Aircraft Pilot, Class 4 (multicopter)"
+         }
+        },
+        {
+         "d": "2023.05",
+         "t": {
+          "ko": "자기주도학습코칭지도사 1급",
+          "en": "Self-Directed Learning Coach, Level 1"
+         }
+        },
+        {
+         "d": "2022.12",
+         "t": {
+          "ko": "슘페터 창업디렉터 2급",
+          "en": "Schumpeter Startup Director, Level 2"
+         }
+        },
+        {
+         "d": "2022.12",
+         "t": {
+          "ko": "드론촬영사",
+          "en": "Drone Photographer"
+         }
+        },
+        {
+         "d": "2022.02",
+         "t": {
+          "ko": "창업상권분석사",
+          "en": "Startup Trade Area Analyst"
+         },
+         "s": {
+          "ko": "한국산업교육원",
+          "en": "Korea Industrial Education Institute"
+         }
+        },
+        {
+         "d": "2020.11",
+         "t": {
+          "ko": "부동산자산관리전문가",
+          "en": "Real Estate Asset Management Specialist"
+         },
+         "s": {
+          "ko": "한국산업교육원",
+          "en": "Korea Industrial Education Institute"
+         }
+        },
+        {
+         "d": "2020.08",
+         "t": {
+          "ko": "진로지도사 1급",
+          "en": "Career Counselor, Level 1"
+         },
+         "s": {
+          "ko": "한국능률협회(KMA)",
+          "en": "Korea Management Association (KMA)"
+         }
+        },
+        {
+         "d": "2020.04",
+         "t": {
+          "ko": "건물관리사 1급",
+          "en": "Building Manager, Level 1"
+         },
+         "s": {
+          "ko": "한국자격검정평가진흥원",
+          "en": "Korea Qualification Assessment Promotion Institute"
+         }
+        },
+        {
+         "d": "2019.06",
+         "t": {
+          "ko": "부동산분양상담전문가 1급",
+          "en": "Real Estate Pre-Sale Consulting Specialist, Level 1"
+         },
+         "s": {
+          "ko": "한국자격검정평가진흥원",
+          "en": "Korea Qualification Assessment Promotion Institute"
+         }
+        },
+        {
+         "d": "2019.06",
+         "t": {
+          "ko": "부동산권리분석사 1급",
+          "en": "Real Estate Title Analyst, Level 1"
+         },
+         "s": {
+          "ko": "한국자격검정평가진흥원",
+          "en": "Korea Qualification Assessment Promotion Institute"
+         }
+        },
+        {
+         "d": "2019.04",
+         "t": {
+          "ko": "부동산권리분석사",
+          "en": "Real Estate Title Analyst"
+         },
+         "s": {
+          "ko": "한국산업교육원",
+          "en": "Korea Industrial Education Institute"
+         }
+        },
+        {
+         "d": "2019.03",
+         "t": {
+          "ko": "빌딩관리사 1급",
+          "en": "Building Management Specialist, Level 1"
+         },
+         "s": {
+          "ko": "한국자격검정평가진흥원",
+          "en": "Korea Qualification Assessment Promotion Institute"
+         }
+        },
+        {
+         "d": "2019.03",
+         "t": {
+          "ko": "부동산자산관리전문가 1급",
+          "en": "Real Estate Asset Management Specialist, Level 1"
+         },
+         "s": {
+          "ko": "한국자격검정평가진흥원",
+          "en": "Korea Qualification Assessment Promotion Institute"
+         }
+        },
+        {
+         "d": "2018.01",
+         "t": {
+          "ko": "부동산분양상담사",
+          "en": "Real Estate Pre-Sale Consultant"
+         },
+         "s": {
+          "ko": "한국산업교육원",
+          "en": "Korea Industrial Education Institute"
+         }
+        },
+        {
+         "d": "2017.11",
+         "t": {
+          "ko": "빌딩경영관리사 (국가공인)",
+          "en": "Building Management Specialist (nationally accredited)"
+         },
+         "s": {
+          "ko": "한국산업교육원",
+          "en": "Korea Industrial Education Institute"
+         }
+        },
+        {
+         "d": "2015.10",
+         "t": {
+          "ko": "소방안전관리자 1급 (국가공인)",
+          "en": "Fire Safety Manager, Level 1 (nationally accredited)"
+         },
+         "s": {
+          "ko": "국민안전처 한국소방안전협회",
+          "en": "Korea Fire Safety Association, Ministry of Public Safety and Security"
+         }
+        },
+        {
+         "d": "2014.12",
+         "t": {
+          "ko": "경영 빅데이터 분석사 2급",
+          "en": "Business Big Data Analyst, Level 2"
+         },
+         "s": {
+          "ko": "한국경제신문사",
+          "en": "The Korea Economic Daily"
+         }
+        },
+        {
+         "d": "2014.08",
+         "t": {
+          "ko": "사회조사분석사 2급 (국가공인)",
+          "en": "Social Survey Analyst, Level 2 (nationally accredited)"
+         },
+         "s": {
+          "ko": "한국산업인력공단",
+          "en": "HRD Korea"
+         }
+        }
+       ]
+      },
+      {
+       "head": {
+        "ko": "만료",
+        "en": "Expired"
+       },
+       "count_unit": {
+        "ko": "종",
+        "en": ""
+       },
+       "rows": [
+        {
+         "d": "2021.02",
+         "t": {
+          "ko": "수업컨설턴트 3급",
+          "en": "Instructional Consultant, Level 3"
+         },
+         "s": {
+          "ko": "한국교육공학회 (2024.02.28 만료)",
+          "en": "Korean Society for Educational Technology (expired 2024.02.28)"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "papers",
+   "title": {
+    "ko": "논문",
+    "en": "Papers"
+   },
+   "nav": {
+    "ko": "논문",
+    "en": "Papers"
+   },
+   "blocks": [
+    {
+     "type": "p",
+     "text": {
+      "ko": "2001년부터 논문 {count}편을 냈습니다.",
+      "en": "I have published {count} papers since 2001."
+     }
+    },
+    {
+     "type": "group",
+     "title": {
+      "ko": "국제 학술지 (SCOPUS)",
+      "en": "International journals (SCOPUS)"
+     },
+     "table": [
+      {
+       "label": {
+        "ko": "게재",
+        "en": "Published"
+       },
+       "width": "13%"
+      },
+      {
+       "label": {
+        "ko": "논문",
+        "en": "Papers"
+       },
+       "width": "59%"
+      },
+      {
+       "label": {
+        "ko": "학술지",
+        "en": "Journal"
+       },
+       "width": "28%"
+      }
+     ],
+     "rows": [
+      {
+       "d": "2023.02",
+       "t": "Distribution Impact of Rent Control on Seoul Market Rents during the COVID-19",
+       "s": "The Journal of Distribution Science"
+      },
+      {
+       "d": "2018.08",
+       "t": "Study on the Influence of the Emotional Intelligence of Korean Buffet Restaurant on the Organizational Behavior of the Food Service Industry in Korea",
+       "s": "Indian Journal of Public Health Research & Development"
+      },
+      {
+       "d": "2018.06",
+       "t": "Analysis of restaurant image and loyalty based on the physical environment factors in a five-star hotel restaurant in Seoul, Korea",
+       "s": "Asia Life Sciences"
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "title": {
+      "ko": "연도별 전체 목록",
+      "en": "All papers by year"
+     },
+     "tight": true,
+     "groups": [
+      {
+       "head": "2026",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "COVID-19 이후 거시경제변수의 변화로 인한 주택가격의 상승이 주택연금 중도해지건수에 미치는 영향에 관한 연구",
+          "en": "The Effect of Rising Housing Prices Driven by Post-COVID-19 Macroeconomic Changes on Early Terminations of Reverse Mortgages"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "Fuzzy-AHP를 활용한 프롭테크 기반 부동산자산관리 플랫폼의 해외진출 전략 우선순위 분석: 다이아몬드모형의 확장모형을 중심으로",
+          "en": "Prioritizing Overseas Expansion Strategies for Proptech-Based Real Estate Asset Management Platforms Using Fuzzy-AHP: An Extended Diamond Model Approach"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "03.31",
+         "t": {
+          "ko": "재개발사업 리스크의 상대적 중요도에 관한 연구: 창원특례시의 마산을 중심으로",
+          "en": "The Relative Importance of Risks in Redevelopment Projects: The Case of Masan, Changwon Special City"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "02.28",
+         "t": {
+          "ko": "미국의 상호관세 부과가 수도권의 주택가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of U.S. Reciprocal Tariffs on Housing Prices in the Seoul Metropolitan Area"
+         },
+         "s": {
+          "ko": "부동산도시연구 · 건국대학교 부동산도시연구원",
+          "en": "Journal of Real Estate and Urban Studies · Real Estate and Urban Research Institute, Konkuk University"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2025",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "Covid-19 이후의 임대차 3법이 전세 대비 월세 비중에 영향을 미치는 요인에 관한 연구",
+          "en": "Factors of the Three Lease Laws Affecting the Share of Monthly Rent Relative to Jeonse after COVID-19"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "서울시 계약 종료시 보증금 미반환 임차불안이 묵시적 갱신 여부에 미치는 영향에 관한 연구",
+          "en": "The Effect of Tenants' Fear of Unreturned Deposits at Lease End on Implicit Lease Renewal in Seoul"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "전세보증금 채무불이행이 경매건수에 미치는 영향: 수도권을 중심으로",
+          "en": "The Effect of Jeonse Deposit Defaults on the Number of Auctions: Evidence from the Seoul Metropolitan Area"
+         },
+         "s": {
+          "ko": "주택도시금융연구 · 주택도시보증공사",
+          "en": "Journal of Housing and Urban Finance · Korea Housing & Urban Guarantee Corporation"
+         }
+        },
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "DSR(Debt Service Ratio) 규제가 임차권등기명령 건수에 미치는 영향에 관한 연구",
+          "en": "The Effect of DSR (Debt Service Ratio) Regulation on the Number of Leasehold Registration Orders"
+         },
+         "s": {
+          "ko": "주택금융연구 · 한국주택금융공사",
+          "en": "Housing Finance Research · Korea Housing Finance Corporation"
+         }
+        },
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "미국의 상호관세부과 충격이 한국의 아파트가격에 미치는 영향: 수도권을 중심으로",
+          "en": "The Impact of U.S. Reciprocal Tariff Shocks on Korean Apartment Prices: Evidence from the Seoul Metropolitan Area"
+         },
+         "s": {
+          "ko": "대한부동산학회지 · 대한부동산학회",
+          "en": "Journal of the Korea Real Estate Academy · Korea Real Estate Academy"
+         }
+        },
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "임차인의 임차불안이 주거이동 의향에 미치는 영향에 관한 연구",
+          "en": "The Effect of Tenants' Tenure Insecurity on Residential Mobility Intentions"
+         },
+         "s": {
+          "ko": "부동산경영 · 한국부동산경영학회",
+          "en": "Journal of Real Estate Management · Korea Real Estate Management Society"
+         }
+        },
+        {
+         "d": "11.30",
+         "t": {
+          "ko": "스트레스 DSR 규제의 지역별 효과 분석: 서울시 강남3구·마용성·노도강을 중심으로",
+          "en": "Regional Effects of the Stress DSR Regulation: Gangnam 3 Districts, Ma-Yong-Seong and No-Do-Gang in Seoul"
+         },
+         "s": {
+          "ko": "부동산분석 · 한국부동산원",
+          "en": "Journal of Real Estate Analysis · Korea Real Estate Board"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "서울시 보증금 미반환 임차불안이 임차권등기명령 건수에 미치는 영향에 관한 연구",
+          "en": "The Effect of Tenants' Fear of Unreturned Deposits on the Number of Leasehold Registration Orders in Seoul"
+         },
+         "s": {
+          "ko": "대한부동산학회지 · 대한부동산학회",
+          "en": "Journal of the Korea Real Estate Academy · Korea Real Estate Academy"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "창원시 표준지공시지가의 구별 차이에 관한 연구",
+          "en": "Differences in Officially Assessed Standard Land Prices across Districts of Changwon"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "주택분 종합부동산세 과세기준일 이전 아파트 매매거래가 아파트 매매가격의 변화에 미치는 영향에 관한 연구",
+          "en": "The Effect of Apartment Sales before the Comprehensive Real Estate Tax Assessment Date on Apartment Sale Prices"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "주택분 종합부동산세 세율 강화에 따른 아파트 매매가격 변화에 관한 연구",
+          "en": "Apartment Price Changes Following Higher Comprehensive Real Estate Tax Rates on Housing"
+         },
+         "s": {
+          "ko": "대한부동산학회지 · 대한부동산학회",
+          "en": "Journal of the Korea Real Estate Academy · Korea Real Estate Academy"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "공정시장가액비율 변화가 아파트 매매가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Changes in the Fair Market Value Ratio on Apartment Sale Prices"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "아파트 역전세가 전세보증사고에 미치는 영향에 관한 연구",
+          "en": "The Effect of Reverse Jeonse in Apartments on Jeonse Guarantee Defaults"
+         },
+         "s": {
+          "ko": "토지주택연구 · 한국토지주택공사 토지주택연구원",
+          "en": "LHI Journal of Land, Housing, and Urban Affairs · Land & Housing Institute, Korea Land & Housing Corporation"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "임대차계약 갱신시 월세비중에 영향을 미치는 요인에 관한 연구: 서울시를 중심으로",
+          "en": "Factors Affecting the Monthly Rent Share at Lease Renewal: The Case of Seoul"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": "韩国中小企业在中国市场的本土化生存困境与图为路径",
+         "s": "WORLD MARKET · 上海诗新华印刷有限公司"
+        },
+        {
+         "d": "03.31",
+         "t": {
+          "ko": "공시가격 현실화율의 변화가 수도권 아파트 매매가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Changes in the Official Price Realization Rate on Apartment Sale Prices in the Seoul Metropolitan Area"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2024",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "종합부동산세 주택분 기본공제 변화가 아파트 매매가격 변화에 미치는 영향에 관한 연구",
+          "en": "The Effect of Changes in the Basic Deduction of the Comprehensive Real Estate Tax on Housing on Apartment Sale Prices"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "COVID-19 확진자 사망률에 따른 동태적 변화가 아파트 매매가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Dynamic Changes in COVID-19 Case Fatality Rates on Apartment Sale Prices"
+         },
+         "s": {
+          "ko": "대한부동산학회지 · 대한부동산학회",
+          "en": "Journal of the Korea Real Estate Academy · Korea Real Estate Academy"
+         }
+        },
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "거시경제변수가 리츠수익률에 미치는 영향에 관한 연구",
+          "en": "The Effect of Macroeconomic Variables on REIT Returns"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "민간투자사업 리스크의 단계별 상대적 중요도에 관한 연구: 창원특례시를 중심으로",
+          "en": "The Relative Importance of Risks by Stage in Private Investment Projects: The Case of Changwon Special City"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "도시재생뉴딜사업의 상대적 리스크에 관한 연구: 창원특례시를 중심으로",
+          "en": "The Relative Risks of Urban Regeneration New Deal Projects: The Case of Changwon Special City"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "경상남도 지역별 아파트 매매가격 결정모형에 관한 연구: 창원시, 진주시, 김해시, 양산시의 비교를 중심으로",
+          "en": "Apartment Price Determination Models by Region in Gyeongsangnam-do: A Comparison of Changwon, Jinju, Gimhae and Yangsan"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "08.31",
+         "t": {
+          "ko": "수도권의 지역별 주택금융정책의 변화가 주택가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Regional Housing Finance Policy Changes on Housing Prices in the Seoul Metropolitan Area"
+         },
+         "s": {
+          "ko": "부동산도시연구 · 건국대학교 부동산도시연구원",
+          "en": "Journal of Real Estate and Urban Studies · Real Estate and Urban Research Institute, Konkuk University"
+         }
+        },
+        {
+         "d": "08.31",
+         "t": {
+          "ko": "DSR 정책특성이 아파트 매매가격에 미치는 영향에 관한 연구: 수도권을 중심으로",
+          "en": "The Effect of DSR Policy Characteristics on Apartment Sale Prices: Evidence from the Seoul Metropolitan Area"
+         },
+         "s": {
+          "ko": "한국감정평가학회",
+          "en": "Korea Appraisal Society"
+         }
+        },
+        {
+         "d": "02.29",
+         "t": {
+          "ko": "아파트의 역전세에 영향을 미치는 요인에 관한 연구",
+          "en": "Factors Affecting Reverse Jeonse in Apartments"
+         },
+         "s": {
+          "ko": "부동산도시연구 · 건국대학교 부동산도시연구원",
+          "en": "Journal of Real Estate and Urban Studies · Real Estate and Urban Research Institute, Konkuk University"
+         }
+        },
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "종합부동산세의 정책적 변화가 아파트 매매가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Policy Changes in the Comprehensive Real Estate Tax on Apartment Sale Prices"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2023",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "경상남도 창원시와 김해시, 진주시 주택가격 변화의 차이 비교에 관한 연구",
+          "en": "A Comparison of Housing Price Changes in Changwon, Gimhae and Jinju, Gyeongsangnam-do"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "주택금융정책의 변화가 주택가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Housing Finance Policy Changes on Housing Prices"
+         },
+         "s": {
+          "ko": "주택금융리서치 통권 제31호 · 한국주택금융공사",
+          "en": "Housing Finance Research, No. 31 · Korea Housing Finance Corporation"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "재건축 아파트 사업추진 단계별 가격변동에 관한 연구",
+          "en": "Price Changes by Project Stage in Apartment Reconstruction"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "07.31",
+         "t": {
+          "ko": "아파트 전세가율의 변동이 아파트 매매가격에 미치는 영향에 관한 연구: 역전세 발생 가능성을 중심으로",
+          "en": "The Effect of Changes in the Jeonse-to-Price Ratio on Apartment Sale Prices: Focusing on the Likelihood of Reverse Jeonse"
+         },
+         "s": {
+          "ko": "부동산분석 · 한국부동산원",
+          "en": "Journal of Real Estate Analysis · Korea Real Estate Board"
+         }
+        },
+        {
+         "d": "02",
+         "t": "Distribution Impact of Rent Control on Seoul Market Rents during the COVID-19",
+         "s": "The Journal of Distribution Science (SCOPUS)"
+        }
+       ]
+      },
+      {
+       "head": "2022",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "COVID-19 등 팬데믹 이후의 부동산시장에 관한 연구: 주택가격에 미치는 영향을 중심으로",
+          "en": "The Real Estate Market after COVID-19 and Other Pandemics: Effects on Housing Prices"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "11.30",
+         "t": {
+          "ko": "아파트 분양권 전매특성이 아파트 매매가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Resale Characteristics of Apartment Pre-Sale Rights on Apartment Sale Prices"
+         },
+         "s": {
+          "ko": "주택연구 · 한국주택학회",
+          "en": "Housing Studies Review · Korean Housing Association"
+         }
+        },
+        {
+         "d": "08.15",
+         "t": {
+          "ko": "분양권 전매제도가 아파트 매매가격에 미치는 영향 및 정책효과에 대한 연구",
+          "en": "The Effect of the Pre-Sale Right Resale System on Apartment Sale Prices and Its Policy Effects"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "분양권 전매제한 기간별 조세가 매매가격에 미치는 영향",
+          "en": "The Effect of Taxation by Resale Restriction Period of Pre-Sale Rights on Sale Prices"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "03.31",
+         "t": {
+          "ko": "아파트 매매거래량 영향요인 연구: 창원시를 중심으로",
+          "en": "Factors Affecting Apartment Transaction Volume: The Case of Changwon"
+         },
+         "s": {
+          "ko": "부동산융복합연구 · 한국부동산융복합학회",
+          "en": "Journal of Real Estate Convergence · Korea Real Estate Convergence Society"
+         }
+        },
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "창원시 아파트 자산시장과 공간시장의 관련성에 관한 연구",
+          "en": "The Relationship between the Apartment Asset Market and Space Market in Changwon"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "창원시 지가변동률에 미치는 영향 요인에 관한 연구",
+          "en": "Factors Affecting Land Price Changes in Changwon"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2021",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.25",
+         "t": {
+          "ko": "서울 오피스 반복매매 패턴의 특성에 관한 연구",
+          "en": "Characteristics of Repeat-Sale Patterns of Seoul Office Buildings"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "벡터오차수정모형(VECM)을 이용한 아파트 매매가격 결정모형에 관한 연구: 창원시 주택시장을 중심으로",
+          "en": "An Apartment Price Determination Model Using a Vector Error Correction Model (VECM): The Changwon Housing Market"
+         },
+         "s": {
+          "ko": "주택금융연구 · 한국주택금융공사",
+          "en": "Housing Finance Research · Korea Housing Finance Corporation"
+         }
+        },
+        {
+         "d": "03.31",
+         "t": {
+          "ko": "부동산자산관리 측면에서 유치원의 특성이 유치원 성과에 미치는 영향에 관한 연구: 경상남도 창원시를 중심으로",
+          "en": "The Effect of Kindergarten Characteristics on Kindergarten Performance from a Real Estate Asset Management Perspective: Changwon, Gyeongsangnam-do"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2020",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "창원시 아파트 공급량에 영향을 미치는 요인에 관한 연구",
+          "en": "Factors Affecting Apartment Supply in Changwon"
+         },
+         "s": "LHI Journal · LH"
+        },
+        {
+         "d": "12.23",
+         "t": {
+          "ko": "전월세 대책이 아파트 전세가격에 미치는 영향에 관한 연구: 서울과 경기도를 중심으로",
+          "en": "The Effect of Jeonse and Monthly Rent Measures on Apartment Jeonse Prices: Seoul and Gyeonggi-do"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "12.20",
+         "t": {
+          "ko": "창원시 아파트 미분양에 미치는 영향에 관한 연구: 2016년 구조적 변화를 중심으로",
+          "en": "Factors Affecting Unsold Apartments in Changwon: The 2016 Structural Change"
+         },
+         "s": {
+          "ko": "부동산정책연구 · 한국부동산정책학회",
+          "en": "Journal of Real Estate Policy Studies · Korea Real Estate Policy Association"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "아파트 전세가격에 미치는 영향에 관한 연구: 창원시를 중심으로",
+          "en": "Factors Affecting Apartment Jeonse Prices: The Case of Changwon"
+         },
+         "s": {
+          "ko": "부동산정책연구 · 한국부동산정책학회",
+          "en": "Journal of Real Estate Policy Studies · Korea Real Estate Policy Association"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "북한 주택사업의 남북 공동개발협력방안 연구",
+          "en": "Inter-Korean Joint Development Cooperation for Housing Projects in North Korea"
+         },
+         "s": {
+          "ko": "부동산법학 · 한국부동산법학회",
+          "en": "Journal of Real Estate Law · Korea Real Estate Law Association"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "규제지역지정의 주택가격 효과: 서울과 경기도를 중심으로",
+          "en": "Housing Price Effects of Regulated Area Designation: Seoul and Gyeonggi-do"
+         },
+         "s": {
+          "ko": "부동산법학 · 한국부동산법학회",
+          "en": "Journal of Real Estate Law · Korea Real Estate Law Association"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "도시개발사업의 사업방식별 리스크 요인의 상대적 중요도에 관한 연구: 평택시 도시개발사업을 대상으로",
+          "en": "The Relative Importance of Risk Factors by Project Type in Urban Development Projects: Urban Development Projects in Pyeongtaek"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "청주시 행정구역별 상가의 매매가격에 영향을 미치는 요인에 관한 연구",
+          "en": "Factors Affecting Retail Property Sale Prices by Administrative District in Cheongju"
+         },
+         "s": {
+          "ko": "부동산경영 · 한국부동산경영학회",
+          "en": "Journal of Real Estate Management · Korea Real Estate Management Society"
+         }
+        },
+        {
+         "d": "05.30",
+         "t": {
+          "ko": "연령별 수익용 부동산의 임대수익에 영향을 미치는 요인에 관한 연구: 중년과 장년을 중심으로",
+          "en": "Factors Affecting Rental Income of Income-Producing Real Estate by Age: Middle-Aged and Older Owners"
+         },
+         "s": {
+          "ko": "부동산정책연구 · 한국부동산정책학회",
+          "en": "Journal of Real Estate Policy Studies · Korea Real Estate Policy Association"
+         }
+        },
+        {
+         "d": "04.30",
+         "t": {
+          "ko": "북한 경제특구 자금조달 수단으로서 REITs의 활용에 관한 연구: 개성공업지구 적용가능성을 중심으로",
+          "en": "Using REITs to Finance North Korean Special Economic Zones: Applicability to the Kaesong Industrial Complex"
+         },
+         "s": {
+          "ko": "국토계획 · 대한국토도시계획학회",
+          "en": "Journal of Korea Planning Association · Korea Planning Association"
+         }
+        },
+        {
+         "d": "03.31",
+         "t": {
+          "ko": "창원시 재개발사업 추진단계별 갈등요인 분석에 대한 연구",
+          "en": "Conflict Factors by Stage in Redevelopment Projects in Changwon"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "고정효과모형을 이용한 통합창원시 미분양 아파트의 결정요인 변화에 관한 연구",
+          "en": "Changes in the Determinants of Unsold Apartments in the Integrated Changwon City Using a Fixed Effects Model"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2019",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "창원시 인구의 변화가 주택가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Population Change on Housing Prices in Changwon"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "12.23",
+         "t": {
+          "ko": "창원시 준공 후 미분양 아파트의 결정요인에 관한 연구: 2016년 이전과 이후 비교를 중심으로",
+          "en": "Determinants of Completed but Unsold Apartments in Changwon: Before and After 2016"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "AHP분석을 이용한 도시개발사업의 개발 리스크 요인 연구",
+          "en": "Development Risk Factors in Urban Development Projects Using AHP"
+         },
+         "s": {
+          "ko": "부동산정책연구 · 한국부동산정책학회",
+          "en": "Journal of Real Estate Policy Studies · Korea Real Estate Policy Association"
+         }
+        },
+        {
+         "d": "08.31",
+         "t": {
+          "ko": "상가건물 임대차보호법 제10조의 4 권리금 회수기회 보호의 정당한 사유에 관한 연구",
+          "en": "Legitimate Grounds for Protecting the Opportunity to Recover Key Money under Article 10-4 of the Commercial Building Lease Protection Act"
+         },
+         "s": {
+          "ko": "감정평가학논집 · 한국감정평가학회",
+          "en": "Journal of Appraisal Studies · Korea Appraisal Society"
+         }
+        },
+        {
+         "d": "08.15",
+         "t": {
+          "ko": "서울과 지방의 아파트 매매가격에 미치는 영향 요인에 관한 연구",
+          "en": "Factors Affecting Apartment Sale Prices in Seoul and Non-Capital Regions"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "05.25",
+         "t": {
+          "ko": "서울과 경남의 주택가격에 대한 정책 어떻게 할 것인가?",
+          "en": "What Should Housing Price Policy Be for Seoul and Gyeongnam?"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "03.31",
+         "t": {
+          "ko": "창원시의 아파트 매매가격형성에 대한 영향요인 분석: 미분양 아파트의 영향을 중심으로",
+          "en": "Factors in Apartment Price Formation in Changwon: The Effect of Unsold Apartments"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "미분양 아파트 결정모형에 관한 연구: 통합 창원시 사례를 중심으로",
+          "en": "A Model of Unsold Apartments: The Case of the Integrated Changwon City"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "AHP분석을 이용한 장기미집행 도시공원의 일몰제로 인한 문제점의 상대적 중요도에 관한 연구",
+          "en": "The Relative Importance of Problems Caused by the Sunset Rule for Long-Unexecuted Urban Parks Using AHP"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2018",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "수도권 은퇴계층의 주거이동시 면적의 다운사이징에 미치는 영향에 관한 연구",
+          "en": "Factors Affecting Downsizing of Floor Area When Retirees Move in the Seoul Metropolitan Area"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "12.23",
+         "t": {
+          "ko": "기업형 임대주택(뉴스테이)의 주거서비스가 입주의향에 미치는 영향에 관한 연구",
+          "en": "The Effect of Housing Services in Corporate Rental Housing (New Stay) on Intention to Move In"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "08",
+         "t": "Study on the Influence of the Emotional Intelligence of Korean Buffet Restaurant on the Organizational Behavior of the Food Service Industry in Korea",
+         "s": "Indian Journal of Public Health Research & Development (SCOPUS)"
+        },
+        {
+         "d": "08.15",
+         "t": {
+          "ko": "동적패널모형을 이용한 수익용 부동산의 임대수익에 미치는 영향에 관한 연구",
+          "en": "Factors Affecting Rental Income of Income-Producing Real Estate Using a Dynamic Panel Model"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "08.15",
+         "t": {
+          "ko": "지역 주택시장의 변화에 관한 연구: 서울시와 통합창원시의 동태적 비교를 중심으로",
+          "en": "Changes in Regional Housing Markets: A Dynamic Comparison of Seoul and the Integrated Changwon City"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "06",
+         "t": "Analysis of restaurant image and loyalty based on the physical environment factors in a five-star hotel restaurant in Seoul, Korea",
+         "s": "Asia Life Sciences · The Asian International Journal of Life Sciences (SCOPUS)"
+        },
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "경로모형을 이용한 기업형 임대주택 특성이 인지도와 호감도 및 입주의향에 미치는 영향에 관한 연구",
+          "en": "The Effect of Corporate Rental Housing Characteristics on Awareness, Favorability and Intention to Move In Using a Path Model"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2017",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "확률효과모형을 이용한 특성별 수익용 부동산의 임대수익 영향요인에 관한 연구",
+          "en": "Determinants of Rental Income by Type of Income-Producing Real Estate Using a Random Effects Model"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "기업형 임대주택(뉴스테이)의 특성이 입주의향에 관한 연구: 경상남도 통영시를 중심으로",
+          "en": "Characteristics of Corporate Rental Housing (New Stay) and Intention to Move In: Tongyeong, Gyeongsangnam-do"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "12.23",
+         "t": {
+          "ko": "패널데이터를 이용한 금융위기 이전과 이후 수익용 부동산의 임대수익 영향요인에 관한 연구",
+          "en": "Determinants of Rental Income of Income-Producing Real Estate before and after the Financial Crisis Using Panel Data"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "12.23",
+         "t": {
+          "ko": "상가건물임대차보호법상 권리금 규정의 문제점과 개선방안에 관한 연구",
+          "en": "Problems and Improvements in the Key Money Provisions of the Commercial Building Lease Protection Act"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "08.15",
+         "t": {
+          "ko": "대규모 개발사업에 따른 토지가격의 지역별 특성에 관한 연구",
+          "en": "Regional Characteristics of Land Prices Following Large-Scale Development Projects"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "08.15",
+         "t": {
+          "ko": "도시통합의 인구증감과 부동산시장과의 관련성 연구: 통합창원시 사례를 중심으로",
+          "en": "Population Change from City Integration and Its Relationship with the Real Estate Market: The Case of the Integrated Changwon City"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "산업단지 개발에 따른 지가형성요인에 관한 연구",
+          "en": "Land Price Formation Factors Following Industrial Complex Development"
+         },
+         "s": {
+          "ko": "지적과국토정보 · 공간정보연구원",
+          "en": "Journal of Cadastre & Land InformatiX · Spatial Information Research Institute"
+         }
+        },
+        {
+         "d": "05.25",
+         "t": {
+          "ko": "패널로짓분석을 이용한 가구주 연령별 임차인의 주거이동에 관한 연구",
+          "en": "Residential Mobility of Tenants by Age of Household Head Using Panel Logit Analysis"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "05.25",
+         "t": {
+          "ko": "집합건물의 공용부분 관리소유에 관한 연구",
+          "en": "Management and Ownership of Common Areas in Condominium Buildings"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "04.30",
+         "t": {
+          "ko": "동적 패널 모형을 이용한 대규모 개발사업에 따른 토지가격의 동태적 변화에 대한 연구",
+          "en": "Dynamic Changes in Land Prices Following Large-Scale Development Projects Using a Dynamic Panel Model"
+         },
+         "s": {
+          "ko": "GRI논총 · 경기개발연구원",
+          "en": "GRI Review · Gyeonggi Research Institute"
+         }
+        },
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "지방도시지역의 공간구조 특성이 지가에 미치는 영향에 관한 연구: 충청북도 청주시를 중심으로",
+          "en": "The Effect of Spatial Structure on Land Prices in Provincial Cities: Cheongju, Chungcheongbuk-do"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2016",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "11.30",
+         "t": {
+          "ko": "공모형 부동산펀드의 수익률에 영향을 미치는 요인에 관한 연구: 대출형과 임대형을 중심으로",
+          "en": "Factors Affecting Returns of Public Real Estate Funds: Loan-Type and Rental-Type Funds"
+         },
+         "s": {
+          "ko": "주택연구 · 한국주택학회",
+          "en": "Housing Studies Review · Korean Housing Association"
+         }
+        },
+        {
+         "d": "10.19",
+         "t": {
+          "ko": "수익용 부동산의 임대수익 영향 요인에 관한 연구",
+          "en": "Factors Affecting Rental Income of Income-Producing Real Estate"
+         },
+         "s": {
+          "ko": "2016년 한국노동패널 학술대회 논문집 · 한국노동연구원",
+          "en": "Proceedings of the 2016 Korean Labor and Income Panel Study Conference · Korea Labor Institute"
+         }
+        },
+        {
+         "d": "09.30",
+         "t": {
+          "ko": "수도권 거주 은퇴자의 주거면적 변동 결정요인에 관한 연구",
+          "en": "Determinants of Changes in Living Space among Retirees in the Seoul Metropolitan Area"
+         },
+         "s": {
+          "ko": "도시행정학보 · 한국도시행정학회",
+          "en": "Journal of the Korean Urban Management Association · Korean Urban Management Association"
+         }
+        },
+        {
+         "d": "08.15",
+         "t": {
+          "ko": "동적패널모형을 이용한 임차인의 보증금 대비 월세가격 비율에 영향을 미치는 요인에 관한 연구",
+          "en": "Factors Affecting Tenants' Monthly Rent-to-Deposit Ratio Using a Dynamic Panel Model"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "공익사업에 따른 이주대책제도의 문제점 및 개선방안",
+          "en": "Problems and Improvements in the Relocation Measures for Public Projects"
+         },
+         "s": {
+          "ko": "부동산경영 · 한국부동산경영학회",
+          "en": "Journal of Real Estate Management · Korea Real Estate Management Society"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "가구주의 연령층별 주택 점유형태에 미치는 영향에 관한 연구: 세계 금융위기 이전과 이후를 비교하여",
+          "en": "The Effect of Household Head Age on Housing Tenure Choice: Before and After the Global Financial Crisis"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "05.25",
+         "t": {
+          "ko": "패널로짓분석을 이용한 가구주 연령별 임차인의 전·월세 선택에 관한 연구",
+          "en": "Tenants' Choice between Jeonse and Monthly Rent by Age of Household Head Using Panel Logit Analysis"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2015",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "벡터오차수정모형(VECM)을 이용한 금융위기 이전과 이후의 아파트의 가격과 거래량 간의 관계에 대한 연구: 수도권을 중심으로",
+          "en": "The Relationship between Apartment Prices and Transaction Volume before and after the Financial Crisis Using a VECM: The Seoul Metropolitan Area"
+         },
+         "s": {
+          "ko": "주거환경 · 한국주거환경학회",
+          "en": "Journal of the Residential Environment Institute of Korea · Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "12.23",
+         "t": {
+          "ko": "구조방정식을 이용한 부동산 개발 사전교육의 효과분석에 관한 연구: 교육내용과 품질을 중심으로",
+          "en": "The Effect of Pre-Training in Real Estate Development Using Structural Equation Modeling: Training Content and Quality"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "06.30",
+         "t": {
+          "ko": "서울 강남지역과 강남지역 이외 지역의 아파트 전세가율(매매가격 대비 전세가격 비율) 차이에 관한 연구",
+          "en": "Differences in Apartment Jeonse-to-Price Ratios between Gangnam and Other Areas of Seoul"
+         },
+         "s": {
+          "ko": "부동산경영 · 한국부동산경영학회",
+          "en": "Journal of Real Estate Management · Korea Real Estate Management Society"
+         }
+        },
+        {
+         "d": "06.20",
+         "t": {
+          "ko": "노인전용주거시설에 대한 인식 연구",
+          "en": "Perceptions of Senior Housing Facilities"
+         },
+         "s": {
+          "ko": "부동산정책연구 · 한국부동산정책학회",
+          "en": "Journal of Real Estate Policy Studies · Korea Real Estate Policy Association"
+         }
+        },
+        {
+         "d": "05.25",
+         "t": {
+          "ko": "주택시장의 경기변동과 인과관계에 관한 연구",
+          "en": "Business Cycles and Causality in the Housing Market"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "03.31",
+         "t": {
+          "ko": "구조방정식모형을 이용한 수도권의 부동산 중개서비스 품질에 관한 연구",
+          "en": "Service Quality of Real Estate Brokerage in the Seoul Metropolitan Area Using Structural Equation Modeling"
+         },
+         "s": {
+          "ko": "도시행정학보 · 한국도시행정학회",
+          "en": "Journal of the Korean Urban Management Association · Korean Urban Management Association"
+         }
+        },
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "구조방정식모형을 이용한 수도권 은퇴계층의 주거만족도에 관한 연구",
+          "en": "Residential Satisfaction of Retirees in the Seoul Metropolitan Area Using Structural Equation Modeling"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2014",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.30",
+         "t": {
+          "ko": "주택 가격결정의 이론 및 실증적 분석에 관한 연구",
+          "en": "Theory and Empirical Analysis of Housing Price Determination"
+         },
+         "s": {
+          "ko": "대한부동산학회지 · 대한부동산학회",
+          "en": "Journal of the Korea Real Estate Academy · Korea Real Estate Academy"
+         }
+        },
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "금융위기 이전과 이후의 아파트 매매가격과 전세가격의 변화에 관한 연구",
+          "en": "Changes in Apartment Sale and Jeonse Prices before and after the Financial Crisis"
+         },
+         "s": {
+          "ko": "부동산경영 · 한국부동산경영학회",
+          "en": "Journal of Real Estate Management · Korea Real Estate Management Society"
+         }
+        },
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "한국 중소제조기업의 국내복귀(U-Turn) 결정요인에 관한 연구",
+          "en": "Determinants of Reshoring (U-Turn) Decisions by Korean Small and Medium Manufacturers"
+         },
+         "s": {
+          "ko": "전문경영인연구 · 한국전문경영인학회",
+          "en": "Korean Journal of Professional Management · Korean Society of Professional Management"
+         }
+        },
+        {
+         "d": "12.30",
+         "t": {
+          "ko": "VAR모형을 이용한 거시경제변수가 서울 아파트 전세가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Macroeconomic Variables on Seoul Apartment Jeonse Prices Using a VAR Model"
+         },
+         "s": {
+          "ko": "GRI논총 · 경기개발연구원",
+          "en": "GRI Review · Gyeonggi Research Institute"
+         }
+        },
+        {
+         "d": "12.23",
+         "t": {
+          "ko": "부동산 개발사업에 관한 단계별 리스크 요인의 상대적 중요도와 효율적인 리스크 관리 방안에 관한 연구",
+          "en": "The Relative Importance of Risk Factors by Stage in Real Estate Development and Efficient Risk Management"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "08.20",
+         "t": {
+          "ko": "특성별 서울 아파트 전세가격 결정모형에 관한 연구: OLS 회귀분석과 PLS 회귀분석을 중심으로",
+          "en": "Seoul Apartment Jeonse Price Models by Characteristics: OLS and PLS Regression"
+         },
+         "s": {
+          "ko": "한국지적학회지 · 한국지적학회",
+          "en": "Journal of the Korean Society of Cadastre · Korean Society of Cadastre"
+         }
+        },
+        {
+         "d": "05.30",
+         "t": {
+          "ko": "임차인의 전·월세 선택 및 주거이동에 관한 연구",
+          "en": "Tenants' Choice between Jeonse and Monthly Rent and Residential Mobility"
+         },
+         "s": {
+          "ko": "제11회 한국노동패널 학술대회 논문집 · 한국노동연구원",
+          "en": "Proceedings of the 11th Korean Labor and Income Panel Study Conference · Korea Labor Institute"
+         }
+        },
+        {
+         "d": "05.31",
+         "t": {
+          "ko": "서울 외국기업 주재원 임대주택 시장의 지역별 특성 분석",
+          "en": "Regional Characteristics of the Rental Housing Market for Expatriate Employees of Foreign Firms in Seoul"
+         },
+         "s": {
+          "ko": "주택연구 · 한국주택학회",
+          "en": "Housing Studies Review · Korean Housing Association"
+         }
+        },
+        {
+         "d": "05.25",
+         "t": {
+          "ko": "GARCH(1, 1) 모형을 이용한 전국 아파트 전세가격의 거시적 동태모형에 대한 연구",
+          "en": "A Macro Dynamic Model of Nationwide Apartment Jeonse Prices Using GARCH(1, 1)"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "05.25",
+         "t": {
+          "ko": "서울 아파트 전세가격과 매매가격의 차이에 관한 연구",
+          "en": "Differences between Jeonse and Sale Prices of Seoul Apartments"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2013",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.30",
+         "t": {
+          "ko": "공익사업용지 취득·보상제도의 문제점 및 개선방안",
+          "en": "Problems and Improvements in Land Acquisition and Compensation for Public Projects"
+         },
+         "s": {
+          "ko": "부동산경영 · 한국부동산경영학회",
+          "en": "Journal of Real Estate Management · Korea Real Estate Management Society"
+         }
+        },
+        {
+         "d": "12.23",
+         "t": {
+          "ko": "자기회귀교차지연모형을 이용한 금융위기 이전과 이후 강남지역과 강남 이외 지역 아파트 전세가격과 매매가격의 관계에 대한 연구",
+          "en": "Jeonse and Sale Prices of Apartments in Gangnam and Other Areas before and after the Financial Crisis Using an Autoregressive Cross-Lagged Model"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "08.15",
+         "t": {
+          "ko": "잠재성장모형을 이용한 금융위기 이전과 이후 서울 아파트 전세가격과 매매가격의 관계에 대한 연구",
+          "en": "Jeonse and Sale Prices of Seoul Apartments before and after the Financial Crisis Using a Latent Growth Model"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "05.25",
+         "t": {
+          "ko": "경로분석을 이용한 서울 외국인 임대주택의 임대료 결정모형에 관한 연구",
+          "en": "A Rent Determination Model for Foreigners' Rental Housing in Seoul Using Path Analysis"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "수도권 아파트 전세가격의 공간적 전이효과에 관한 연구",
+          "en": "Spatial Spillover Effects of Apartment Jeonse Prices in the Seoul Metropolitan Area"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2006",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.31",
+         "t": {
+          "ko": "부동산마케팅활동의 이론적 접근",
+          "en": "A Theoretical Approach to Real Estate Marketing"
+         },
+         "s": {
+          "ko": "사회과학논총 · 강남대학교 사회과학연구소",
+          "en": "Journal of Social Science · Institute of Social Sciences, Kangnam University"
+         }
+        },
+        {
+         "d": "08.15",
+         "t": {
+          "ko": "강남 재건축아파트 가격이 신도시 아파트 가격에 미치는 영향에 대한 연구",
+          "en": "The Effect of Gangnam Reconstruction Apartment Prices on New Town Apartment Prices"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2004",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "02.15",
+         "t": {
+          "ko": "시장세분화를 통한 서울시 아파트 가격결정특성 및 선호에 관한 연구",
+          "en": "Apartment Price Determinants and Preferences in Seoul through Market Segmentation"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2002",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "12.23",
+         "t": {
+          "ko": "CART와 Hedonic Price Function을 이용한 서울 오피스시장의 특성에 관한 연구",
+          "en": "Characteristics of the Seoul Office Market Using CART and a Hedonic Price Function"
+         },
+         "s": {
+          "ko": "부동산학보 · 한국부동산학회",
+          "en": "Korea Real Estate Review · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "09.26",
+         "t": {
+          "ko": "CART와 Hedonic Price Function을 이용한 서울 오피스시장의 특성에 관한 연구",
+          "en": "Characteristics of the Seoul Office Market Using CART and a Hedonic Price Function"
+         },
+         "s": {
+          "ko": "2002 SPSS 사용자 사례논문집 Vol. 7 · SPSS KOREA",
+          "en": "2002 SPSS User Case Studies Vol. 7 · SPSS KOREA"
+         }
+        }
+       ]
+      },
+      {
+       "head": "2001",
+       "count_unit": {
+        "ko": "편",
+        "en": [
+         "paper",
+         "papers"
+        ]
+       },
+       "rows": [
+        {
+         "d": "09.20",
+         "t": {
+          "ko": "K-평균 군집분석을 이용한 시장세분화 전략에 관한 연구",
+          "en": "Market Segmentation Strategy Using K-Means Cluster Analysis"
+         },
+         "s": {
+          "ko": "2001 SPSS 사용자 사례논문집 Vol. 6 · SPSS KOREA (장려상)",
+          "en": "2001 SPSS User Case Studies Vol. 6 · SPSS KOREA (Honorable Mention)"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talks",
+   "title": {
+    "ko": "학술발표",
+    "en": "Presentations"
+   },
+   "nav": {
+    "ko": "발표",
+    "en": "Talks"
+   },
+   "blocks": [
+    {
+     "type": "p",
+     "text": {
+      "ko": "학회와 세미나에서 {count}편을 발표했습니다. 한국부동산학회 전국부동산학술발표대회에서 학술발표상을 여섯 번 받았습니다.",
+      "en": "I have given {count} presentations at conferences and seminars, and received the Best Presentation Award six times at the Korea Real Estate Society's National Real Estate Conference."
+     }
+    },
+    {
+     "type": "group",
+     "rows": [
+      {
+       "d": "2025.05",
+       "t": {
+        "ko": "임대차계약 갱신시 월세비중에 영향을 미치는 요인에 관한 연구",
+        "en": "Factors Affecting the Monthly Rent Share at Lease Renewal"
+       },
+       "s": {
+        "ko": "한국부동산융복합학회 2025년도 춘계학술세미나",
+        "en": "Korea Real Estate Convergence Society 2025 Spring Seminar"
+       }
+      },
+      {
+       "d": "2024.12",
+       "t": {
+        "ko": "국내기업의 해외 부동산개발사업에 대한 성공요인",
+        "en": "Success Factors of Korean Firms in Overseas Real Estate Development"
+       },
+       "s": {
+        "ko": "한국무역통상학회 2024년 동계학술대회",
+        "en": "Korea Trade Research Association 2024 Winter Conference"
+       }
+      },
+      {
+       "d": "2024.06",
+       "t": {
+        "ko": "해외개발사업의 투자환경에 따른 리스크와 타당성조사 요인에 대한 연구",
+        "en": "Risks and Feasibility Study Factors by Investment Environment in Overseas Development Projects"
+       },
+       "s": {
+        "ko": "한국무역통상학회 2024년 하계학술대회",
+        "en": "Korea Trade Research Association 2024 Summer Conference"
+       }
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "groups": [
+      {
+       "rows": [
+        {
+         "d": "2024.04",
+         "t": {
+          "ko": "해외 부동산개발시 중요한 요소",
+          "en": "Key Factors in Overseas Real Estate Development"
+         },
+         "s": {
+          "ko": "한국무역통상학회 제1회 해외개발프로젝트 연구회(ODP) 콜로퀴엄",
+          "en": "Korea Trade Research Association, 1st Overseas Development Project (ODP) Colloquium"
+         }
+        },
+        {
+         "d": "2024.02",
+         "t": {
+          "ko": "해외개발사업과 부동산시스템의 관련성",
+          "en": "Overseas Development Projects and Real Estate Systems"
+         },
+         "s": {
+          "ko": "한국무역통상학회 제30회 글로벌 경쟁력 콜로퀴엄",
+          "en": "Korea Trade Research Association, 30th Global Competitiveness Colloquium"
+         }
+        },
+        {
+         "d": "2023.10",
+         "t": {
+          "ko": "재건축 아파트 사업추진 단계별 가격변동에 관한 연구",
+          "en": "Price Changes by Project Stage in Apartment Reconstruction"
+         },
+         "s": {
+          "ko": "한국부동산융복합학회 2023년 추계학술세미나 「주택시장 정상화 전략」 (우수논문상)",
+          "en": "Korea Real Estate Convergence Society 2023 Fall Seminar, “Strategies for Normalizing the Housing Market” (Best Paper Award)"
+         }
+        },
+        {
+         "d": "2022.12",
+         "t": {
+          "ko": "아파트 역전세현상, 원인과 대안",
+          "en": "Reverse Jeonse in Apartments: Causes and Remedies"
+         },
+         "s": {
+          "ko": "한국감정평가학회 2022년 하반기 학술대회",
+          "en": "Korea Appraisal Society 2022 Fall Conference"
+         }
+        },
+        {
+         "d": "2022.05",
+         "t": {
+          "ko": "아파트 전세가율의 상승으로 인한 문제가 아파트 매매가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Rising Jeonse-to-Price Ratios on Apartment Sale Prices"
+         },
+         "s": {
+          "ko": "한국부동산학회 제75차 전국부동산학술발표대회 (학술발표상)",
+          "en": "Korea Real Estate Society, 75th National Real Estate Conference (Best Presentation Award)"
+         }
+        },
+        {
+         "d": "2022.03",
+         "t": {
+          "ko": "아파트 매매거래량 영향요인 연구",
+          "en": "Factors Affecting Apartment Transaction Volume"
+         },
+         "s": {
+          "ko": "한국부동산융복합학회 제5회 학술세미나",
+          "en": "Korea Real Estate Convergence Society, 5th Seminar"
+         }
+        },
+        {
+         "d": "2022.02",
+         "t": {
+          "ko": "분양권 전매제도가 아파트 매매가격에 미치는 영향 및 정책효과에 대한 연구",
+          "en": "The Effect of the Pre-Sale Right Resale System on Apartment Sale Prices and Its Policy Effects"
+         },
+         "s": {
+          "ko": "2022년 경제학 공동학술대회 · 한국부동산학회",
+          "en": "2022 Joint Conference of Economics Associations · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "2021.11",
+         "t": {
+          "ko": "COVID-19 등 팬데믹 이후의 부동산시장: 주택가격에 미치는 영향을 중심으로",
+          "en": "The Real Estate Market after COVID-19 and Other Pandemics: Effects on Housing Prices"
+         },
+         "s": {
+          "ko": "한국부동산학회 제73차 전국부동산학술발표대회 (학술발표상)",
+          "en": "Korea Real Estate Society, 73rd National Real Estate Conference (Best Presentation Award)"
+         }
+        },
+        {
+         "d": "2021.06",
+         "t": {
+          "ko": "경남지역 경제의 현안과 미래 대응전략: 창원시 주택시장 분석",
+          "en": "Current Issues and Future Strategies for the Gyeongnam Economy: An Analysis of the Changwon Housing Market"
+         },
+         "s": {
+          "ko": "한국은행 경남본부·경남대학교·한국환경정책학회 공동세미나",
+          "en": "Joint Seminar of the Bank of Korea Gyeongnam Branch, Kyungnam University and the Korea Environmental Policy Society"
+         }
+        },
+        {
+         "d": "2020.11",
+         "t": {
+          "ko": "전월세 대책이 아파트 전세가격에 미치는 영향에 관한 연구: 서울과 경기도를 중심으로",
+          "en": "The Effect of Jeonse and Monthly Rent Measures on Apartment Jeonse Prices: Seoul and Gyeonggi-do"
+         },
+         "s": {
+          "ko": "한국부동산학회 제70차 전국부동산학술발표대회 (학술발표상)",
+          "en": "Korea Real Estate Society, 70th National Real Estate Conference (Best Presentation Award)"
+         }
+        },
+        {
+         "d": "2020.09",
+         "t": {
+          "ko": "패널자료를 이용한 규제지역 지정에 따른 서울과 경기도의 주택가격에 미치는 영향에 관한 연구",
+          "en": "The Effect of Regulated Area Designation on Housing Prices in Seoul and Gyeonggi-do Using Panel Data"
+         },
+         "s": {
+          "ko": "한국부동산법학회 2020년 하계 학술대회",
+          "en": "Korea Real Estate Law Association 2020 Summer Conference"
+         }
+        },
+        {
+         "d": "2019.02",
+         "t": {
+          "ko": "서울과 지방의 부동산 가격정책을 어떻게 할 것인가?",
+          "en": "What Should Real Estate Price Policy Be for Seoul and Non-Capital Regions?"
+         },
+         "s": {
+          "ko": "2019 경제학 공동학술대회 · 한국부동산학회",
+          "en": "2019 Joint Conference of Economics Associations · Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "2018.11",
+         "t": {
+          "ko": "창원시 주택시장 불안정의 원인과 해결방안에 관한 연구",
+          "en": "Causes of and Solutions to Instability in the Changwon Housing Market"
+         },
+         "s": {
+          "ko": "창원형 주거안정대책 마련 세미나",
+          "en": "Seminar on Housing Stabilization Measures for Changwon"
+         }
+        },
+        {
+         "d": "2018.06",
+         "t": {
+          "ko": "지역 주택시장의 변화에 관한 연구: 서울시와 통합창원시의 동태적 비교를 중심으로",
+          "en": "Changes in Regional Housing Markets: A Dynamic Comparison of Seoul and the Integrated Changwon City"
+         },
+         "s": {
+          "ko": "한국부동산학회 2018년 전반기 전국부동산학술발표대회 (학술발표상)",
+          "en": "Korea Real Estate Society, 2018 First-Half National Real Estate Conference (Best Presentation Award)"
+         }
+        },
+        {
+         "d": "2017.12",
+         "t": "A Study On the Effects of the Physical Environment of Five-Star Hotel Restaurants in Seoul on Restaurant Image and Restaurant Preference",
+         "s": "14th 2017 International Interdisciplinary Workshop (General Co-chairs)"
+        },
+        {
+         "d": "2017.06",
+         "t": {
+          "ko": "도시통합의 인구증감과 부동산시장과의 관련성 연구: 통합 창원시 사례를 중심으로",
+          "en": "Population Change from City Integration and Its Relationship with the Real Estate Market: The Case of the Integrated Changwon City"
+         },
+         "s": {
+          "ko": "한국부동산학회 2017년 전반기 전국부동산학술발표대회 (학술발표상)",
+          "en": "Korea Real Estate Society, 2017 First-Half National Real Estate Conference (Best Presentation Award)"
+         }
+        },
+        {
+         "d": "2016.10",
+         "t": {
+          "ko": "수익용 부동산의 임대수익 영향 요인에 관한 연구",
+          "en": "Factors Affecting Rental Income of Income-Producing Real Estate"
+         },
+         "s": {
+          "ko": "2016년 한국노동패널 학술대회 · 한국노동연구원",
+          "en": "2016 Korean Labor and Income Panel Study Conference · Korea Labor Institute"
+         }
+        },
+        {
+         "d": "2014.12",
+         "t": {
+          "ko": "금융위기 이전과 이후의 서울 아파트 매매가격과 전세가격의 변화에 관한 연구",
+          "en": "Changes in Seoul Apartment Sale and Jeonse Prices before and after the Financial Crisis"
+         },
+         "s": {
+          "ko": "한국부동산경영학회 2014년 하반기 세미나",
+          "en": "Korea Real Estate Management Society 2014 Fall Seminar"
+         }
+        },
+        {
+         "d": "2014.05",
+         "t": {
+          "ko": "임차인의 전·월세 선택 및 주거이동에 관한 연구",
+          "en": "Tenants' Choice between Jeonse and Monthly Rent and Residential Mobility"
+         },
+         "s": {
+          "ko": "한국노동패널 학술대회 · 한국노동연구원",
+          "en": "Korean Labor and Income Panel Study Conference · Korea Labor Institute"
+         }
+        },
+        {
+         "d": "2013.05",
+         "t": {
+          "ko": "서울 아파트 전세가격과 매매가격의 관계에 대한 연구: 잠재성장모형을 적용하여",
+          "en": "The Relationship between Jeonse and Sale Prices of Seoul Apartments: A Latent Growth Model"
+         },
+         "s": {
+          "ko": "한국부동산학회 2013년 전반기 전국부동산학술발표대회 (학술발표상)",
+          "en": "Korea Real Estate Society, 2013 First-Half National Real Estate Conference (Best Presentation Award)"
+         }
+        },
+        {
+         "d": "2004.06",
+         "t": {
+          "ko": "표준지공시지가의 가격특성에 관한 연구: 2002 서울시를 사례로",
+          "en": "Price Characteristics of Officially Assessed Standard Land Prices: Seoul, 2002"
+         },
+         "s": {
+          "ko": "한국부동산분석학회 2004 춘계학술대회",
+          "en": "Korea Real Estate Analysts Association 2004 Spring Conference"
+         }
+        },
+        {
+         "d": "2002.09",
+         "t": {
+          "ko": "CART와 Hedonic Price Function을 이용한 서울 오피스시장의 특성에 관한 연구",
+          "en": "Characteristics of the Seoul Office Market Using CART and a Hedonic Price Function"
+         },
+         "s": {
+          "ko": "2002 SPSS 사용자 사례 논문집 Vol. 7",
+          "en": "2002 SPSS User Case Studies Vol. 7"
+         }
+        },
+        {
+         "d": "2001.09",
+         "t": {
+          "ko": "k-평균 군집분석을 이용한 아파트의 시장세분화 전략에 관한 연구",
+          "en": "Apartment Market Segmentation Strategy Using K-Means Cluster Analysis"
+         },
+         "s": {
+          "ko": "2001 SPSS 사용자 사례 논문집 Vol. 6 (장려상)",
+          "en": "2001 SPSS User Case Studies Vol. 6 (Honorable Mention)"
+         }
+        },
+        {
+         "d": "2001.01",
+         "t": {
+          "ko": "아파트 마케팅 전략에 관한 연구: 시장세분화, 제품포지셔닝 및 4P's 마케팅믹스 전략을 중심으로",
+          "en": "Apartment Marketing Strategy: Market Segmentation, Product Positioning and the 4P Marketing Mix"
+         },
+         "s": {
+          "ko": "한국부동산분석학회 2001 신춘세미나",
+          "en": "Korea Real Estate Analysts Association 2001 New Year Seminar"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "title": {
+    "ko": "저서",
+    "en": "Books"
+   },
+   "nav": {
+    "ko": "저서",
+    "en": "Books"
+   },
+   "blocks": [
+    {
+     "type": "group",
+     "rows": [
+      {
+       "d": "2024.03",
+       "t": {
+        "ko": "**부동산투자금융론** · 신화출판사 (((2인 공저)))",
+        "en": "**Real Estate Investment and Finance** · Shinhwa Publishing (((two co-authors)))"
+       }
+      },
+      {
+       "d": "2020.03",
+       "t": {
+        "ko": "**부동산금융론** · 신화출판사 (((단독)))",
+        "en": "**Real Estate Finance** · Shinhwa Publishing (((sole author)))"
+       }
+      },
+      {
+       "d": "2012.01",
+       "t": {
+        "ko": "**한국의 부동산전문업** · 형설출판사 (((공저)))",
+        "en": "**Real Estate Professions in Korea** · Hyungseul Publishing (((co-author)))"
+       }
+      },
+      {
+       "d": "2010.02",
+       "t": {
+        "ko": "**부동산윤리** · 형설출판사 (((공저)))",
+        "en": "**Real Estate Ethics** · Hyungseul Publishing (((co-author)))"
+       }
+      },
+      {
+       "d": "2007.07",
+       "t": {
+        "ko": "**부동산창업실무** · 고원 (((공저)))",
+        "en": "**Starting a Real Estate Business in Practice** · Gowon (((co-author)))"
+       }
+      },
+      {
+       "d": "2004.09",
+       "t": {
+        "ko": "**부동산학개론** · 형설출판사 (((공저)))",
+        "en": "**Introduction to Real Estate** · Hyungseul Publishing (((co-author)))"
+       }
+      },
+      {
+       "d": "2004.06",
+       "t": {
+        "ko": "**기술적·경제적·법률적 측면에서 본 펜션·전원주택 컨설팅이론과 실무** · 형설출판사 (((공저)))",
+        "en": "**Consulting Theory and Practice for Pensions and Country Houses: Technical, Economic and Legal Perspectives** · Hyungseul Publishing (((co-author)))"
+       }
+      },
+      {
+       "d": "2003.12",
+       "t": {
+        "ko": "**부동산개발사업의 투자사례분석** · 형설출판사 (((공저)))",
+        "en": "**Investment Case Analysis of Real Estate Development Projects** · Hyungseul Publishing (((co-author)))"
+       }
+      },
+      {
+       "d": "2003.06",
+       "t": {
+        "ko": "**부동산학개론** · 형설출판사 (((공저)))",
+        "en": "**Introduction to Real Estate** · Hyungseul Publishing (((co-author)))"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "projects",
+   "title": {
+    "ko": "연구용역",
+    "en": "Research Projects"
+   },
+   "nav": {
+    "ko": "연구용역",
+    "en": "Research Projects"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "groups": [
+      {
+       "rows": [
+        {
+         "d": "2024.08",
+         "t": {
+          "ko": "창원시 도시재생 이대로 괜찮은가?",
+          "en": "Is Changwon's Urban Regeneration on the Right Track?"
+         },
+         "s": {
+          "ko": "창원시의회 도시발전연구회",
+          "en": "Urban Development Study Group, Changwon City Council"
+         }
+        },
+        {
+         "d": "2023.11",
+         "t": {
+          "ko": "창원시 민간투자사업 실태파악 및 대안에 관한 연구",
+          "en": "Private Investment Projects in Changwon: Current Status and Alternatives"
+         },
+         "s": {
+          "ko": "창원시의회 도시발전연구회",
+          "en": "Urban Development Study Group, Changwon City Council"
+         }
+        },
+        {
+         "d": "2023.03",
+         "t": {
+          "ko": "해외투자기업들과 외국투자기업들의 투자결정요인 분석",
+          "en": "Investment Determinants of Korean Firms Investing Abroad and Foreign Firms Investing in Korea"
+         },
+         "s": {
+          "ko": "대한상공회의소",
+          "en": "Korea Chamber of Commerce and Industry"
+         }
+        },
+        {
+         "d": "2023.02",
+         "t": {
+          "ko": "창원국가산업단지 내 지식산업센터의 변화와 미래",
+          "en": "Knowledge Industry Centers in the Changwon National Industrial Complex: Change and Future"
+         },
+         "s": {
+          "ko": "신화철강(주)",
+          "en": "Shinhwa Steel Co., Ltd."
+         }
+        },
+        {
+         "d": "2020.06",
+         "t": {
+          "ko": "창원시 주택시장 분석 및 정책방안 연구",
+          "en": "Analysis of the Changwon Housing Market and Policy Options"
+         },
+         "s": {
+          "ko": "창원시정연구원",
+          "en": "Changwon Research Institute"
+         }
+        },
+        {
+         "d": "2020.06",
+         "t": {
+          "ko": "중소기업 직장어린이집 확대방안",
+          "en": "Expanding Workplace Childcare Centers at Small and Medium Enterprises"
+         },
+         "s": {
+          "ko": "한국근로복지공단",
+          "en": "Korea Workers' Compensation and Welfare Service"
+         }
+        },
+        {
+         "d": "2018.02",
+         "t": {
+          "ko": "경기도시공사 융복합센터 건립사업 수요조사",
+          "en": "Demand Survey for the Gyeonggi Housing & Urban Development Corporation Convergence Center"
+         },
+         "s": {
+          "ko": "지방공기업평가 투자분석센터",
+          "en": "Investment Analysis Center for Local Public Enterprise Evaluation"
+         }
+        },
+        {
+         "d": "2017.12",
+         "t": {
+          "ko": "장대마을 도시재생 프로젝트 도시재생 뉴딜사업 컨설팅",
+          "en": "Urban Regeneration New Deal Consulting for the Jangdae Village Urban Regeneration Project"
+         },
+         "s": {
+          "ko": "통영시",
+          "en": "Tongyeong City"
+         }
+        },
+        {
+         "d": "2017.07",
+         "t": {
+          "ko": "경남 통영지역 기업형 임대주택(뉴스테이)의 수요조사",
+          "en": "Demand Survey for Corporate Rental Housing (New Stay) in Tongyeong, Gyeongnam"
+         },
+         "s": {
+          "ko": "덕진산업개발",
+          "en": "Deokjin Industrial Development"
+         }
+        },
+        {
+         "d": "2015.12",
+         "t": {
+          "ko": "경평계량지표 컨설팅",
+          "en": "Consulting on Quantitative Indicators for Public Enterprise Management Evaluation"
+         },
+         "s": "KOTRA"
+        },
+        {
+         "d": "2015.11",
+         "t": {
+          "ko": "경제활성화를 위한 산지관리 제도의 합리적 개선방안",
+          "en": "Rational Improvements to the Mountain Land Management System for Economic Revitalization"
+         },
+         "s": {
+          "ko": "DSD삼호",
+          "en": "DSD Samho"
+         }
+        },
+        {
+         "d": "2015.10",
+         "t": {
+          "ko": "해양안보박물관 건립을 위한 기본계획 연구",
+          "en": "Master Plan for a Maritime Security Museum"
+         },
+         "s": {
+          "ko": "국토교통부",
+          "en": "Ministry of Land, Infrastructure and Transport"
+         }
+        },
+        {
+         "d": "2014.01",
+         "t": {
+          "ko": "고양 하늘마을6단지 택지가격요인 평가 의견서",
+          "en": "Opinion on Land Price Factors for Goyang Haneul Village Complex 6"
+         },
+         "s": {
+          "ko": "한백손해사정법인",
+          "en": "Hanbaek Loss Adjusters"
+         }
+        },
+        {
+         "d": "2013.07",
+         "t": {
+          "ko": "세계일류상품 지원제도 개선방안 수립 연구용역",
+          "en": "Improving the Support Program for World-Class Products"
+         },
+         "s": {
+          "ko": "산업통상자원부",
+          "en": "Ministry of Trade, Industry and Energy"
+         }
+        },
+        {
+         "d": "2013.04",
+         "t": {
+          "ko": "퀸덤2차 아파트 적정 분양가격 분석 보고서",
+          "en": "Appropriate Pre-Sale Price Analysis for Queendom 2nd Apartments"
+         },
+         "s": {
+          "ko": "한백손해사정법인",
+          "en": "Hanbaek Loss Adjusters"
+         }
+        },
+        {
+         "d": "2013.02",
+         "t": {
+          "ko": "청라지구 반도유보라아파트 조망가치 평가 의견서",
+          "en": "Opinion on the View Value of Bando U-Bora Apartments in Cheongna District"
+         },
+         "s": {
+          "ko": "한백손해사정법인",
+          "en": "Hanbaek Loss Adjusters"
+         }
+        },
+        {
+         "d": "2012.11",
+         "t": {
+          "ko": "LH 대학생 전세임대 실태조사",
+          "en": "Survey of LH Jeonse Rental Housing for University Students"
+         },
+         "s": {
+          "ko": "LH공사",
+          "en": "LH (Korea Land & Housing Corporation)"
+         }
+        },
+        {
+         "d": "2012.09",
+         "t": {
+          "ko": "농업계 특성화고 졸업인력 활용 실태 및 인력 수요 전망 조사",
+          "en": "Employment of Agricultural Specialized High School Graduates and Workforce Demand Outlook"
+         },
+         "s": {
+          "ko": "한국직업능력개발원",
+          "en": "Korea Research Institute for Vocational Education and Training"
+         }
+        },
+        {
+         "d": "2012.04",
+         "t": {
+          "ko": "국내 복귀기업 투자지원 활성화 방안 수립 용역",
+          "en": "Promoting Investment Support for Reshoring Companies"
+         },
+         "s": {
+          "ko": "지식경제부",
+          "en": "Ministry of Knowledge Economy"
+         }
+        },
+        {
+         "d": "2011.06",
+         "t": {
+          "ko": "광역권 기술인력 수급 미스매치 해소방안 연구",
+          "en": "Resolving Mismatches in Technical Workforce Supply and Demand in Metropolitan Regions"
+         },
+         "s": {
+          "ko": "한국산업기술진흥원",
+          "en": "Korea Institute for Advancement of Technology"
+         }
+        },
+        {
+         "d": "2010.12",
+         "t": {
+          "ko": "대구 연구개발특구 입주수요조사",
+          "en": "Tenant Demand Survey for the Daegu Research and Development Special Zone"
+         },
+         "s": {
+          "ko": "지식경제부 · 대구광역시 · 경상북도",
+          "en": "Ministry of Knowledge Economy · Daegu Metropolitan City · Gyeongsangbuk-do"
+         }
+        },
+        {
+         "d": "2010.11",
+         "t": {
+          "ko": "광주 연구개발특구 입주수요조사",
+          "en": "Tenant Demand Survey for the Gwangju Research and Development Special Zone"
+         },
+         "s": {
+          "ko": "LH공사 · (주)서영엔지니어링",
+          "en": "LH (Korea Land & Housing Corporation) · Seoyoung Engineering Co., Ltd."
+         }
+        },
+        {
+         "d": "2010.10",
+         "t": {
+          "ko": "대중교통 운행현황 및 이용실태 조사",
+          "en": "Survey of Public Transit Operations and Ridership"
+         },
+         "s": {
+          "ko": "교통안전공단",
+          "en": "Korea Transportation Safety Authority"
+         }
+        },
+        {
+         "d": "2010.08",
+         "t": {
+          "ko": "전문계고 졸업 인력 활용 실태 및 인력수요 전망 조사",
+          "en": "Employment of Vocational High School Graduates and Workforce Demand Outlook"
+         },
+         "s": {
+          "ko": "한국직업능력개발원",
+          "en": "Korea Research Institute for Vocational Education and Training"
+         }
+        },
+        {
+         "d": "2009.11",
+         "t": {
+          "ko": "광교 에콘힐 개발을 위한 설문조사 보고서",
+          "en": "Survey Report for the Development of Gwanggyo Econ Hill"
+         },
+         "s": {
+          "ko": "메이트플러스",
+          "en": "Mateplus"
+         }
+        },
+        {
+         "d": "2007.04",
+         "t": {
+          "ko": "주택 분양가상한제 관련 택지비 적정가격평가방안에 관한 연구",
+          "en": "Appropriate Land Cost Valuation under the Housing Pre-Sale Price Cap"
+         },
+         "s": {
+          "ko": "한국감정평가협회",
+          "en": "Korea Association of Property Appraisers"
+         }
+        },
+        {
+         "d": "2003.12",
+         "t": {
+          "ko": "서비스 만족도 제고를 위한 무역관(KTC) 자원투입 자본예산 기법에 관한 연구보고서",
+          "en": "Capital Budgeting for Resource Allocation to Korea Trade Centers (KTC) to Improve Service Satisfaction"
+         },
+         "s": "KOTRA"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "awards",
+   "title": {
+    "ko": "수상",
+    "en": "Awards"
+   },
+   "nav": {
+    "ko": "수상",
+    "en": "Awards"
+   },
+   "blocks": [
+    {
+     "type": "panel",
+     "groups": [
+      {
+       "rows": [
+        {
+         "d": "2025.12",
+         "t": {
+          "ko": "**우수논문상** · 한국무역통상학회 2025년 동계학술대회 신진학자 세션",
+          "en": "**Best Paper Award** · Korea Trade Research Association 2025 Winter Conference, Emerging Scholars Session"
+         },
+         "s": {
+          "ko": "「부동산자산관리 플랫폼의 해외진출에 관한 연구」 김성찬·성주한",
+          "en": "“Overseas Expansion of Real Estate Asset Management Platforms,” Seong-chan Kim and Joo Han Sung"
+         }
+        },
+        {
+         "d": "2025.11",
+         "t": {
+          "ko": "**우수논문상** · 한국부동산융복합학회 2025년도 추계학술세미나",
+          "en": "**Best Paper Award** · Korea Real Estate Convergence Society 2025 Fall Seminar"
+         },
+         "s": {
+          "ko": "「서울시의 임차불안이 묵시적 갱신 여부에 미치는 영향」 김성찬·성주한",
+          "en": "“Tenure Insecurity and Implicit Lease Renewal in Seoul,” Seong-chan Kim and Joo Han Sung"
+         }
+        },
+        {
+         "d": "2025.11",
+         "t": {
+          "ko": "**우수논문상** · 한국부동산융복합학회 2025년도 추계학술세미나",
+          "en": "**Best Paper Award** · Korea Real Estate Convergence Society 2025 Fall Seminar"
+         },
+         "s": {
+          "ko": "「중국 부동산 가격변동 연구」 진사·성주한",
+          "en": "“Real Estate Price Fluctuations in China,” Jin Sa and Joo Han Sung"
+         }
+        },
+        {
+         "d": "2025.11",
+         "t": {
+          "ko": "**우수논문상** · 한국부동산융복합학회 2025년도 추계학술세미나",
+          "en": "**Best Paper Award** · Korea Real Estate Convergence Society 2025 Fall Seminar"
+         },
+         "s": {
+          "ko": "「지역별 임차불안이 주거이동 의향에 미치는 영향」 김민지·성주한",
+          "en": "“Regional Tenure Insecurity and Residential Mobility Intentions,” Min-ji Kim and Joo Han Sung"
+         }
+        },
+        {
+         "d": "2025.05",
+         "t": {
+          "ko": "**우수논문상** · 한국부동산융복합학회 2025년도 춘계학술세미나",
+          "en": "**Best Paper Award** · Korea Real Estate Convergence Society 2025 Spring Seminar"
+         },
+         "s": {
+          "ko": "「임대차계약 갱신시 월세비중에 영향을 미치는 요인에 관한 연구」 김성찬·성주한",
+          "en": "“Factors Affecting the Monthly Rent Share at Lease Renewal,” Seong-chan Kim and Joo Han Sung"
+         }
+        },
+        {
+         "d": "2024.12",
+         "t": {
+          "ko": "**우수논문상** · 한국무역통상학회 2024년 동계학술대회",
+          "en": "**Best Paper Award** · Korea Trade Research Association 2024 Winter Conference"
+         },
+         "s": {
+          "ko": "「국내 기업의 해외부동산개발사업에 대한 성공요인」",
+          "en": "“Success Factors of Korean Firms in Overseas Real Estate Development”"
+         }
+        },
+        {
+         "d": "2023.10",
+         "t": {
+          "ko": "**우수논문상** · 한국부동산융복합학회 2023년 추계학술세미나",
+          "en": "**Best Paper Award** · Korea Real Estate Convergence Society 2023 Fall Seminar"
+         },
+         "s": {
+          "ko": "「재건축 아파트 사업추진 단계별 가격변동에 관한 연구」 이영도·성주한",
+          "en": "“Price Changes by Project Stage in Apartment Reconstruction,” Yeong-do Lee and Joo Han Sung"
+         }
+        },
+        {
+         "d": "2022.08",
+         "t": {
+          "ko": "**우수 전임교원 표창** · 창신대학교",
+          "en": "**Commendation for Outstanding Faculty** · Changshin University"
+         },
+         "s": {
+          "ko": "2022학년도 1학기 수업평가 결과 우수 전임교원",
+          "en": "Outstanding faculty in course evaluations, spring semester 2022"
+         }
+        },
+        {
+         "d": "2022.05",
+         "t": {
+          "ko": "**학술발표상** · 한국부동산학회 2022 전반기 전국부동산학술발표대회",
+          "en": "**Best Presentation Award** · Korea Real Estate Society 2022 First-Half National Real Estate Conference"
+         },
+         "s": {
+          "ko": "「아파트 전세가율의 상승으로 인한 문제가 아파트 매매가격에 미치는 영향에 관한 연구」",
+          "en": "“The Effect of Rising Jeonse-to-Price Ratios on Apartment Sale Prices”"
+         }
+        },
+        {
+         "d": "2021.11",
+         "t": {
+          "ko": "**학술발표상** · 한국부동산학회 2021 후반기 전국부동산학술발표대회",
+          "en": "**Best Presentation Award** · Korea Real Estate Society 2021 Second-Half National Real Estate Conference"
+         },
+         "s": {
+          "ko": "「COVID-19 등 팬데믹 이후의 부동산시장」",
+          "en": "“The Real Estate Market after COVID-19 and Other Pandemics”"
+         }
+        },
+        {
+         "d": "2021.08",
+         "t": {
+          "ko": "**우수 전임교원 표창** · 창신대학교",
+          "en": "**Commendation for Outstanding Faculty** · Changshin University"
+         },
+         "s": {
+          "ko": "2021학년도 1학기 수업평가 결과 미래융합지식대학 우수 전임교원",
+          "en": "Outstanding faculty in course evaluations, College of Future Convergence, spring semester 2021"
+         }
+        },
+        {
+         "d": "2020.11",
+         "t": {
+          "ko": "**학술발표상** · 한국부동산학회 2020 후반기 전국부동산학술발표대회",
+          "en": "**Best Presentation Award** · Korea Real Estate Society 2020 Second-Half National Real Estate Conference"
+         },
+         "s": {
+          "ko": "「전월세 대책이 아파트 전세가격에 미치는 영향에 관한 연구: 서울과 경기도를 중심으로」",
+          "en": "“The Effect of Jeonse and Monthly Rent Measures on Apartment Jeonse Prices: Seoul and Gyeonggi-do”"
+         }
+        },
+        {
+         "d": "2018.06",
+         "t": {
+          "ko": "**학술발표상** · 한국부동산학회 2018 전반기 전국부동산학술발표대회",
+          "en": "**Best Presentation Award** · Korea Real Estate Society 2018 First-Half National Real Estate Conference"
+         },
+         "s": {
+          "ko": "「지역 주택시장의 변화에 관한 연구: 서울시와 통합창원시의 동태적 비교를 중심으로」",
+          "en": "“Changes in Regional Housing Markets: A Dynamic Comparison of Seoul and the Integrated Changwon City”"
+         }
+        },
+        {
+         "d": "2017.06",
+         "t": {
+          "ko": "**학술발표상** · 한국부동산학회 2017 전반기 전국부동산학술발표대회",
+          "en": "**Best Presentation Award** · Korea Real Estate Society 2017 First-Half National Real Estate Conference"
+         },
+         "s": {
+          "ko": "「도시통합의 인구증감과 부동산시장과의 관련성 연구: 통합 창원시 사례를 중심으로」",
+          "en": "“Population Change from City Integration and Its Relationship with the Real Estate Market: The Case of the Integrated Changwon City”"
+         }
+        },
+        {
+         "d": "2013.05",
+         "t": {
+          "ko": "**학술발표상** · 한국부동산학회 2013 전반기 전국부동산학술발표대회",
+          "en": "**Best Presentation Award** · Korea Real Estate Society 2013 First-Half National Real Estate Conference"
+         },
+         "s": {
+          "ko": "「서울 아파트 전세가격과 매매가격의 관계에 대한 연구: 잠재성장모형을 적용하여」",
+          "en": "“The Relationship between Jeonse and Sale Prices of Seoul Apartments: A Latent Growth Model”"
+         }
+        },
+        {
+         "d": "2001.09",
+         "t": {
+          "ko": "**장려상** · SPSS KOREA · 2001 SPSS 사용자 사례 논문집",
+          "en": "**Honorable Mention** · SPSS KOREA · 2001 SPSS User Case Studies"
+         },
+         "s": {
+          "ko": "「k-평균 군집분석을 이용한 아파트의 시장세분화 전략에 관한 연구」",
+          "en": "“Apartment Market Segmentation Strategy Using K-Means Cluster Analysis”"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "societies",
+   "title": {
+    "ko": "학회",
+    "en": "Societies"
+   },
+   "nav": {
+    "ko": "학회",
+    "en": "Societies"
+   },
+   "blocks": [
+    {
+     "type": "group",
+     "title": {
+      "ko": "맡고 있는 직책",
+      "en": "Current positions"
+     },
+     "rows": [
+      {
+       "d": "2025.01–",
+       "t": {
+        "ko": "한국주택학회 이사",
+        "en": "Director, Korean Housing Association"
+       }
+      },
+      {
+       "d": "2025.01–",
+       "t": {
+        "ko": "한국주거환경학회 이사",
+        "en": "Director, Residential Environment Institute of Korea"
+       }
+      },
+      {
+       "d": "2024.01–",
+       "t": {
+        "ko": "대한부동산학회 이사·편집위원",
+        "en": "Director and Editorial Board Member, Korea Real Estate Academy"
+       }
+      },
+      {
+       "d": "2024.01–",
+       "t": {
+        "ko": "한국무역통상학회 부회장, 해외개발프로젝트연구회(ODP) 회장",
+        "en": "Vice President, Korea Trade Research Association; Chair, Overseas Development Project (ODP) Study Group"
+       }
+      },
+      {
+       "d": "2022.03–",
+       "t": {
+        "ko": "한국부동산융복합학회 편집위원·학술부회장",
+        "en": "Editorial Board Member and Vice President for Academic Affairs, Korea Real Estate Convergence Society"
+       }
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "groups": [
+      {
+       "head": {
+        "ko": "정회원",
+        "en": "Full member"
+       },
+       "count_unit": {
+        "ko": "곳",
+        "en": ""
+       },
+       "rows": [
+        {
+         "d": "2023.08–",
+         "t": {
+          "ko": "영국왕립측량사협회(RICS)",
+          "en": "Royal Institution of Chartered Surveyors (RICS)"
+         }
+        },
+        {
+         "d": "2021.07–",
+         "t": {
+          "ko": "NAR 국제부동산전문가 CIPS 협회",
+          "en": "NAR Certified International Property Specialist (CIPS) Network"
+         }
+        },
+        {
+         "d": "2017.04–",
+         "t": {
+          "ko": "대한국토·도시계획학회",
+          "en": "Korea Planning Association"
+         }
+        },
+        {
+         "d": "2017.03–",
+         "t": {
+          "ko": "IREM(미국부동산관리사협회)",
+          "en": "IREM (Institute of Real Estate Management)"
+         }
+        },
+        {
+         "d": "2015.11–",
+         "t": {
+          "ko": "CCIM(미국부동산투자분석사) 협회",
+          "en": "CCIM Institute"
+         }
+        },
+        {
+         "d": "2015.10–",
+         "t": {
+          "ko": "한국주거환경학회",
+          "en": "Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "2010.01–",
+         "t": {
+          "ko": "한국부동산분석학회",
+          "en": "Korea Real Estate Analysts Association"
+         }
+        }
+       ]
+      },
+      {
+       "head": {
+        "ko": "지난 직책",
+        "en": "Past positions"
+       },
+       "count_unit": {
+        "ko": "건",
+        "en": ""
+       },
+       "rows": [
+        {
+         "d": "2022.09–2024.08",
+         "t": {
+          "ko": "한국관광레저학회 창업이사",
+          "en": "Founding Director, Korea Academic Society of Tourism and Leisure"
+         }
+        },
+        {
+         "d": "2022.01–2023.12",
+         "t": {
+          "ko": "한국주거환경학회 편집위원",
+          "en": "Editorial Board Member, Residential Environment Institute of Korea"
+         }
+        },
+        {
+         "d": "2020.12–2022.11",
+         "t": {
+          "ko": "한국부동산학회 편집위원",
+          "en": "Editorial Board Member, Korea Real Estate Society"
+         }
+        },
+        {
+         "d": "2020.09–2021.08",
+         "t": {
+          "ko": "한국관광레저학회 이사",
+          "en": "Director, Korea Academic Society of Tourism and Leisure"
+         }
+        },
+        {
+         "d": "2020.03–2022.02",
+         "t": {
+          "ko": "한국관광연구학회 이사",
+          "en": "Director, Korea Tourism Research Association"
+         }
+        },
+        {
+         "d": "2018.03–2021.02",
+         "t": {
+          "ko": "대한관광경영학회 학술이사",
+          "en": "Director of Academic Affairs, Korea Tourism and Hospitality Management Association"
+         }
+        },
+        {
+         "d": "2017.01–2021.12",
+         "t": {
+          "ko": "인문사회과학기술융합학회 교육이사",
+          "en": "Director of Education, Society for Convergence of Humanities, Social Sciences and Technology"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "committees",
+   "title": {
+    "ko": "위원회",
+    "en": "Committees"
+   },
+   "nav": {
+    "ko": "위원회",
+    "en": "Committees"
+   },
+   "blocks": [
+    {
+     "type": "group",
+     "title": {
+      "ko": "임기 중인 위원회",
+      "en": "Current committees"
+     },
+     "rows": [
+      {
+       "d": "2026.11–2028.10",
+       "t": {
+        "ko": "창원시 건축위원회 위원",
+        "en": "Member, Changwon City Building Committee"
+       }
+      },
+      {
+       "d": "2026.09–2028.08",
+       "t": {
+        "ko": "창원시 공동주택 관리지원 심의위원회 위원",
+        "en": "Member, Changwon City Apartment Management Support Review Committee"
+       }
+      },
+      {
+       "d": "2026.09–2028.08",
+       "t": {
+        "ko": "부산도시공사 제12기 기술자문위원(건설지원)",
+        "en": "Technical Advisor (Construction Support), 12th Term, Busan Metropolitan Corporation"
+       }
+      },
+      {
+       "d": "2026.08–2028.08",
+       "t": {
+        "ko": "경상남도 공동주택관리규약 준칙 심의위원회 위원",
+        "en": "Member, Gyeongsangnam-do Review Committee on Standard Apartment Management Bylaws"
+       }
+      },
+      {
+       "d": "2025.11–2027.11",
+       "t": {
+        "ko": "창원시 공동주택관리 분쟁조정위원회 위원",
+        "en": "Member, Changwon City Apartment Management Dispute Mediation Committee"
+       }
+      },
+      {
+       "d": "2025.03–2027.03",
+       "t": {
+        "ko": "함안군 공동주택관리 분쟁조정위원회 위원",
+        "en": "Member, Haman County Apartment Management Dispute Mediation Committee"
+       }
+      },
+      {
+       "d": "2025.01–2027.01",
+       "t": {
+        "ko": "창원시 도시·주거환경정비기금 운용심의위원회 위원",
+        "en": "Member, Changwon City Urban and Residential Environment Improvement Fund Management Committee"
+       }
+      },
+      {
+       "d": "2024.04–2027.04",
+       "t": {
+        "ko": "경상남도 도시재생위원회 위원",
+        "en": "Member, Gyeongsangnam-do Urban Regeneration Committee"
+       }
+      },
+      {
+       "d": "2022.07–",
+       "t": {
+        "ko": "창원시여성회관(진해관)·진해여성인력개발센터 운영위원",
+        "en": "Steering Committee Member, Changwon Women's Center (Jinhae) and Jinhae Women's Resources Development Center"
+       }
+      }
+     ]
+    },
+    {
+     "type": "panel",
+     "groups": [
+      {
+       "head": {
+        "ko": "국가시험·평가위원",
+        "en": "National exams and evaluation panels"
+       },
+       "rows": [
+        {
+         "d": {
+          "ko": "공인중개사",
+          "en": "Licensed Real Estate Agent"
+         },
+         "t": {
+          "ko": "한국산업인력공단 공인중개사 자격시험 사전출제·합숙출제·검토·정답심사위원",
+          "en": "HRD Korea, Licensed Real Estate Agent Exam: pre-setting, residential setting, review and answer verification"
+         }
+        },
+        {
+         "d": {
+          "ko": "감정평가사",
+          "en": "Certified Appraiser"
+         },
+         "t": {
+          "ko": "한국산업인력공단 감정평가사 자격시험 1차 선정출제·2차 출제·중앙채점위원",
+          "en": "HRD Korea, Certified Appraiser Exam: first-stage item selection, second-stage item setting and central grading"
+         }
+        },
+        {
+         "d": {
+          "ko": "연구재단",
+          "en": "National Research Foundation"
+         },
+         "t": {
+          "ko": "한국연구재단 학술대회지원 신규과제 전공심사(패널평가) 평가위원",
+          "en": "Reviewer (panel evaluation), new conference support grants, National Research Foundation of Korea"
+         }
+        },
+        {
+         "d": {
+          "ko": "연구재단",
+          "en": "National Research Foundation"
+         },
+         "t": {
+          "ko": "한국연구재단 학술지평가 전문평가단",
+          "en": "Expert panel for journal evaluation, National Research Foundation of Korea"
+         }
+        },
+        {
+         "d": {
+          "ko": "연구재단",
+          "en": "National Research Foundation"
+         },
+         "t": {
+          "ko": "한국연구재단 2026년도 신진연구자지원사업 신규과제 선정평가(온라인 개별 평가)",
+          "en": "Reviewer (individual online review), 2026 new grants for emerging researchers, National Research Foundation of Korea"
+         }
+        }
+       ]
+      },
+      {
+       "head": {
+        "ko": "지난 위원회",
+        "en": "Past committees"
+       },
+       "count_unit": {
+        "ko": "건",
+        "en": ""
+       },
+       "rows": [
+        {
+         "d": "2025.11–2026.11",
+         "t": {
+          "ko": "재단법인 김해연구원 연구자문위원",
+          "en": "Research Advisor, Gimhae Research Institute"
+         }
+        },
+        {
+         "d": "2025.02–2025.06",
+         "t": {
+          "ko": "건국대학교 부동산학 창학 55주년 기념사업회 이사",
+          "en": "Director, Committee for the 55th Anniversary of Real Estate Studies at Konkuk University"
+         }
+        },
+        {
+         "d": "2024.11–2025.11",
+         "t": {
+          "ko": "재단법인 김해연구원 연구자문위원",
+          "en": "Research Advisor, Gimhae Research Institute"
+         }
+        },
+        {
+         "d": "2024.11–2026.11",
+         "t": {
+          "ko": "양산시 경관위원회 위원",
+          "en": "Member, Yangsan City Landscape Committee"
+         }
+        },
+        {
+         "d": "2024.11–2026.10",
+         "t": {
+          "ko": "한국부동산원 민간임대주택 주거서비스 인증 심사위원(전문가 심사단)",
+          "en": "Reviewer (expert panel), Housing Service Certification for Private Rental Housing, Korea Real Estate Board"
+         }
+        },
+        {
+         "d": "2024.09–2026.09",
+         "t": {
+          "ko": "김해시 도시재생위원회 위원",
+          "en": "Member, Gimhae City Urban Regeneration Committee"
+         }
+        },
+        {
+         "d": "2024.09–2026.09",
+         "t": {
+          "ko": "창원시 부동산가격공시위원회 위원",
+          "en": "Member, Changwon City Real Estate Price Disclosure Committee"
+         }
+        },
+        {
+         "d": "2024.09–2026.08",
+         "t": {
+          "ko": "창원시 공동주택 관리지원 심의위원회 위원",
+          "en": "Member, Changwon City Apartment Management Support Review Committee"
+         }
+        },
+        {
+         "d": "2024.06–2026.05",
+         "t": {
+          "ko": "수원도시공사 개발사업 자문단 위원",
+          "en": "Advisory Panel Member for Development Projects, Suwon Urban Development Corporation"
+         }
+        },
+        {
+         "d": "2024.03–2025.03",
+         "t": {
+          "ko": "제16기 LH 기술심사평가위원(판매관리)",
+          "en": "Technical Review Panel Member (Sales Management), 16th Term, LH"
+         }
+        },
+        {
+         "d": "2024.03–2026.02",
+         "t": {
+          "ko": "창원시 분양가 심사위원회 심사위원",
+          "en": "Reviewer, Changwon City Pre-Sale Price Review Committee"
+         }
+        },
+        {
+         "d": "2024.01–2024.01",
+         "t": {
+          "ko": "한국부동산원 2024년 표준지·표준주택 공시가격 심층점검 외부점검단",
+          "en": "External Inspection Team, in-depth review of 2024 officially assessed prices of standard land and standard housing, Korea Real Estate Board"
+         }
+        },
+        {
+         "d": "2023.11–2023.12",
+         "t": {
+          "ko": "한국부동산원 2024년 표준지·표준주택 시가수준 심층심사 외부점검단",
+          "en": "External Inspection Team, in-depth review of 2024 market value levels of standard land and standard housing, Korea Real Estate Board"
+         }
+        },
+        {
+         "d": "2023.05–2025.05",
+         "t": {
+          "ko": "창원시 행정처분배심제 예비배심원",
+          "en": "Alternate Juror, Changwon City Administrative Disposition Jury"
+         }
+        },
+        {
+         "d": "2023.04–2025.04",
+         "t": {
+          "ko": "사천시 분양가심사위원회 위원장",
+          "en": "Chair, Sacheon City Pre-Sale Price Review Committee"
+         }
+        },
+        {
+         "d": "2023.03–2025.03",
+         "t": {
+          "ko": "함안군 공동주택관리 분쟁조정위원회 위원",
+          "en": "Member, Haman County Apartment Management Dispute Mediation Committee"
+         }
+        },
+        {
+         "d": "2023.03–2024.02",
+         "t": {
+          "ko": "제15기 LH 기술심사평가위원(판매관리)",
+          "en": "Technical Review Panel Member (Sales Management), 15th Term, LH"
+         }
+        },
+        {
+         "d": "2023.02–2024.12",
+         "t": {
+          "ko": "밀양시 임대주택 분쟁조정위원회 위원",
+          "en": "Member, Miryang City Rental Housing Dispute Mediation Committee"
+         }
+        },
+        {
+         "d": "2022.12–2023.01",
+         "t": {
+          "ko": "한국부동산원 2023년 표준지·표준주택 공시가격 심층점검 외부점검단",
+          "en": "External Inspection Team, in-depth review of 2023 officially assessed prices of standard land and standard housing, Korea Real Estate Board"
+         }
+        },
+        {
+         "d": "2022.11–2024.11",
+         "t": {
+          "ko": "양산시 경관위원회 위원",
+          "en": "Member, Yangsan City Landscape Committee"
+         }
+        },
+        {
+         "d": "2022.11–2022.11",
+         "t": {
+          "ko": "한국부동산원 2023년 표준지·표준주택 시가수준 심층심사 외부점검단",
+          "en": "External Inspection Team, in-depth review of 2023 market value levels of standard land and standard housing, Korea Real Estate Board"
+         }
+        },
+        {
+         "d": "2022.09–2024.09",
+         "t": {
+          "ko": "김해시 도시재생위원회 위원",
+          "en": "Member, Gimhae City Urban Regeneration Committee"
+         }
+        },
+        {
+         "d": "2022.09–2024.09",
+         "t": {
+          "ko": "창원시 부동산가격공시위원회 위원",
+          "en": "Member, Changwon City Real Estate Price Disclosure Committee"
+         }
+        },
+        {
+         "d": "2022.09–2024.08",
+         "t": {
+          "ko": "부산도시공사 제10기 기술자문위원(부동산)",
+          "en": "Technical Advisor (Real Estate), 10th Term, Busan Metropolitan Corporation"
+         }
+        },
+        {
+         "d": "2022.04–2024.04",
+         "t": {
+          "ko": "경상남도 도시재생위원회 위원(지역계획)",
+          "en": "Member (Regional Planning), Gyeongsangnam-do Urban Regeneration Committee"
+         }
+        },
+        {
+         "d": "2022.04–2024.03",
+         "t": {
+          "ko": "김해시 기술자문위원회 위원(도시계획)",
+          "en": "Member (Urban Planning), Gimhae City Technical Advisory Committee"
+         }
+        },
+        {
+         "d": "2022.03–2024.02",
+         "t": {
+          "ko": "한국교육개발원 국가교육통계 연구본부 학과(전공)분류 자문위원",
+          "en": "Advisor on Department (Major) Classification, National Education Statistics Division, Korean Educational Development Institute"
+         }
+        },
+        {
+         "d": "2022.02–2023.02",
+         "t": {
+          "ko": "한국주택금융공사 보증심사위원회 부동산자문위원",
+          "en": "Real Estate Advisor, Guarantee Review Committee, Korea Housing Finance Corporation"
+         }
+        },
+        {
+         "d": "2022.02–2024.02",
+         "t": {
+          "ko": "통영시 임대주택분쟁조정위원회 위원",
+          "en": "Member, Tongyeong City Rental Housing Dispute Mediation Committee"
+         }
+        },
+        {
+         "d": "2022.01–2024.12",
+         "t": {
+          "ko": "한국산업단지공단 부동산개발 자문·평가위원(도시·부동산 자산관리)",
+          "en": "Real Estate Development Advisor and Evaluator (Urban and Real Estate Asset Management), Korea Industrial Complex Corporation"
+         }
+        },
+        {
+         "d": "2022.01–2023.12",
+         "t": {
+          "ko": "양산시 도시재생위원회 위원(토지이용)",
+          "en": "Member (Land Use), Yangsan City Urban Regeneration Committee"
+         }
+        },
+        {
+         "d": "2021.12–2022.01",
+         "t": {
+          "ko": "한국부동산원 2022년 표준지·표준주택 공시가격 심층점검 외부점검단",
+          "en": "External Inspection Team, in-depth review of 2022 officially assessed prices of standard land and standard housing, Korea Real Estate Board"
+         }
+        },
+        {
+         "d": "2021.12–2024.11",
+         "t": {
+          "ko": "한국광해광업공단 폐광지역 진흥사업 제5기 자문·심의위원",
+          "en": "Advisory and Review Committee Member, Abandoned Mine Area Promotion Program, 5th Term, Korea Mine Rehabilitation and Mineral Resources Corporation"
+         }
+        },
+        {
+         "d": "2021.11–2023.11",
+         "t": {
+          "ko": "오시리아관광단지 투자유치심의위원회 후보위원",
+          "en": "Candidate Member, Osiria Tourist Complex Investment Attraction Review Committee"
+         }
+        },
+        {
+         "d": "2021.11–2021.11",
+         "t": {
+          "ko": "한국부동산원 2022년 표준지·표준주택 시가수준 심층심사 외부점검단",
+          "en": "External Inspection Team, in-depth review of 2022 market value levels of standard land and standard housing, Korea Real Estate Board"
+         }
+        },
+        {
+         "d": "2021.10–2023.09",
+         "t": {
+          "ko": "창원시 공인중개사 자문위원회 자문위원",
+          "en": "Advisor, Changwon City Licensed Real Estate Agent Advisory Committee"
+         }
+        },
+        {
+         "d": "2021.07–2023.07",
+         "t": {
+          "ko": "경상남도 도시계획위원회 위원(도시계획)",
+          "en": "Member (Urban Planning), Gyeongsangnam-do Urban Planning Committee"
+         }
+        },
+        {
+         "d": "2021.07–2023.07",
+         "t": {
+          "ko": "경상남도 공동위원회 위원(도시계획)",
+          "en": "Member (Urban Planning), Gyeongsangnam-do Joint Committee"
+         }
+        },
+        {
+         "d": "2021.04–2023.04",
+         "t": {
+          "ko": "사천시 분양가심사위원회 위원장",
+          "en": "Chair, Sacheon City Pre-Sale Price Review Committee"
+         }
+        },
+        {
+         "d": "2021.02–2023.02",
+         "t": {
+          "ko": "창원시 인구정책위원회 위원",
+          "en": "Member, Changwon City Population Policy Committee"
+         }
+        },
+        {
+         "d": "2021.01.08",
+         "t": {
+          "ko": "한국부동산원 2021년 표준지 공시지가 심층점검 외부점검단",
+          "en": "External Inspection Team, in-depth review of 2021 officially assessed standard land prices, Korea Real Estate Board"
+         }
+        },
+        {
+         "d": "2021.01–2022.12",
+         "t": {
+          "ko": "우정사업조달센터 우정부동산 개발 업무 자문위원",
+          "en": "Advisor on Postal Real Estate Development, Korea Post Logistics and Procurement Center"
+         }
+        },
+        {
+         "d": "2020.11–2020.11",
+         "t": {
+          "ko": "한국감정원 2021년 표준지·표준주택 시가수준 심층심사 외부점검단",
+          "en": "External Inspection Team, in-depth review of 2021 market value levels of standard land and standard housing, Korea Appraisal Board"
+         }
+        },
+        {
+         "d": "2020.03–2024.02",
+         "t": {
+          "ko": "창원시 분양가 심사위원회 심사위원",
+          "en": "Reviewer, Changwon City Pre-Sale Price Review Committee"
+         }
+        },
+        {
+         "d": "2019.06–2021.05",
+         "t": {
+          "ko": "경남개발공사 제4기 기술자문위원",
+          "en": "Technical Advisor, 4th Term, Gyeongnam Development Corporation"
+         }
+        },
+        {
+         "d": "2018.09–2021.09",
+         "t": {
+          "ko": "한국광해관리공단 폐광지역 진흥사업 제4기 자문·심의위원",
+          "en": "Advisory and Review Committee Member, Abandoned Mine Area Promotion Program, 4th Term, Mine Reclamation Corporation"
+         }
+        },
+        {
+         "d": "2018.09–2020.09",
+         "t": {
+          "ko": "의령군 분양가심사위원회 위원",
+          "en": "Member, Uiryeong County Pre-Sale Price Review Committee"
+         }
+        },
+        {
+         "d": "2018.09–2020.08",
+         "t": {
+          "ko": "부산도시공사 제8기 기술자문위원(부동산)",
+          "en": "Technical Advisor (Real Estate), 8th Term, Busan Metropolitan Corporation"
+         }
+        },
+        {
+         "d": "2018.07–2018.10",
+         "t": {
+          "ko": "MBC경남 라디오 〈오늘의 경남〉 수요코너 부동산트렌드 생방송",
+          "en": "Live weekly real estate trends segment (Wednesdays), MBC Gyeongnam radio program “Today's Gyeongnam”"
+         }
+        },
+        {
+         "d": "2018.03–2019.02",
+         "t": {
+          "ko": "경남신문 칼럼니스트",
+          "en": "Columnist, Gyeongnam Shinmun"
+         }
+        },
+        {
+         "d": "2018.02–2021.02",
+         "t": {
+          "ko": "함안군 공동주택관리 분쟁조정위원회 위원",
+          "en": "Member, Haman County Apartment Management Dispute Mediation Committee"
+         }
+        },
+        {
+         "d": "2017.10–2020",
+         "t": {
+          "ko": "경상남도 도시재생지원단(지역경제)",
+          "en": "Gyeongsangnam-do Urban Regeneration Support Center (Regional Economy)"
+         }
+        },
+        {
+         "d": "2017.08–2023.08",
+         "t": {
+          "ko": "김해도시개발공사 기술자문위원(도시계획)",
+          "en": "Technical Advisor (Urban Planning), Gimhae Urban Development Corporation"
+         }
+        },
+        {
+         "d": "2017.06–2023.06",
+         "t": {
+          "ko": "거제시 건축·경관 공동위원회 위원(사회 및 경제분야)",
+          "en": "Member (Social and Economic Affairs), Geoje City Joint Building and Landscape Committee"
+         }
+        },
+        {
+         "d": "2017.06–2023.06",
+         "t": {
+          "ko": "거제시 건축위원회 위원(사회 및 경제분야)",
+          "en": "Member (Social and Economic Affairs), Geoje City Building Committee"
+         }
+        },
+        {
+         "d": "2017.06–2023.05",
+         "t": {
+          "ko": "경남개발공사 제3·4·5기 기술자문위원(도시계획)",
+          "en": "Technical Advisor (Urban Planning), 3rd–5th Terms, Gyeongnam Development Corporation"
+         }
+        },
+        {
+         "d": "2017.04–2019.04",
+         "t": {
+          "ko": "화성도시공사 기술자문위원",
+          "en": "Technical Advisor, Hwaseong Urban Corporation"
+         }
+        },
+        {
+         "d": "2016.11–2020.03",
+         "t": {
+          "ko": "한국기술교육대학교 직업능력심사평가원 직업능력개발훈련사업 심사평가위원",
+          "en": "Evaluator, Vocational Training Programs, Vocational Competency Evaluation Institute, Korea University of Technology and Education"
+         }
+        },
+        {
+         "d": "2016.04–2020.03",
+         "t": {
+          "ko": "남양주도시공사 제1·2기 기술자문위원회 자문위원",
+          "en": "Advisor, Technical Advisory Committee, 1st–2nd Terms, Namyangju Urban Corporation"
+         }
+        },
+        {
+         "d": "2014.07–2018.07",
+         "t": {
+          "ko": "한국광해관리공단 폐광지역 진흥사업 자문·심의위원",
+          "en": "Advisory and Review Committee Member, Abandoned Mine Area Promotion Program, Mine Reclamation Corporation"
+         }
+        },
+        {
+         "d": "2014.02–2020.02",
+         "t": {
+          "ko": "성남도시개발공사 제1·2·3기 건설자문위원회 자문·심의위원",
+          "en": "Advisory and Review Committee Member, Construction Advisory Committee, 1st–3rd Terms, Seongnam Development Corporation"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "students",
+   "title": {
+    "ko": "연구지도",
+    "en": "Supervision"
+   },
+   "nav": {
+    "ko": "연구지도",
+    "en": "Supervision"
+   },
+   "blocks": [
+    {
+     "type": "p",
+     "text": {
+      "ko": "박사 12명과 석사 8명이 학위를 받았습니다. 지금은 박사과정 6명(수료 포함), 석사과정 9명을 지도하고 있습니다.",
+      "en": "Twelve Ph.D. and eight master's students have completed their degrees under my supervision. I currently supervise six doctoral students (including those who have completed coursework) and nine master's students."
+     }
+    },
+    {
+     "type": "panel",
+     "groups": [
+      {
+       "rows": [
+        {
+         "d": {
+          "ko": "박사 졸업",
+          "en": "Ph.D. alumni"
+         },
+         "t": {
+          "ko": "12명 (2022~2026년)",
+          "en": "12 (2022–2026)"
+         }
+        },
+        {
+         "d": {
+          "ko": "박사과정",
+          "en": "Ph.D. current"
+         },
+         "t": {
+          "ko": "6명 (수료 포함)",
+          "en": "6 (including one who has completed coursework)"
+         }
+        },
+        {
+         "d": {
+          "ko": "석사 졸업",
+          "en": "Master's alumni"
+         },
+         "t": {
+          "ko": "8명 (2016~2026년)",
+          "en": "8 (2016–2026)"
+         }
+        },
+        {
+         "d": {
+          "ko": "석사과정",
+          "en": "Master's current"
+         },
+         "t": {
+          "ko": "9명",
+          "en": "9"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "ko": "{date} 기준 · 출처: 창신대학교 부동산경영학과 교수진 소개",
+  "en": "As of {date} · Source: faculty profile, Department of Real Estate Management, Changshin University"
+ },
+ "ui": {
+  "nav_aria": {
+   "ko": "페이지 목차",
+   "en": "Page contents"
+  }
+ }
+}
