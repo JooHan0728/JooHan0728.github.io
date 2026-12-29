@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "note": "홈페이지 편집 화면 로그인 정보(암호문). 지우거나 고치면 로그인이 안 됩니다.",
+ "kdf": {
+  "name": "PBKDF2",
+  "hash": "SHA-256",
+  "iterations": 600000,
+  "salt": "d3agyNL5rb4n0/JzRhyLgg=="
+ },
+ "cipher": "AES-GCM",
+ "iv": "r26XZI08yUbrl2jC",
+ "ct": "c8y+ELPcbNlm8XUAOS5M3Mo2xD+iglT3/iG+6AQzzecz0rxfxRAIeH8PwL59BLXXQF171M+l++XZ0N01BrTmX7IFUM7ixfcjjyaBpaqIfT0hCfr82Qz8Y64yyHz+8plVgkVHncN6b6SkLpnEdUSglEi5QUdchCUsSTR7DEk7WOnrwir+x+t0enyEbssfvwXI0mGW+JHR1gVYk86nWVnrxtE/37HOy/JCFwmNi1E6naNGnndoOQXwBJQEMWA=",
+ "made": "2026-12-29"
+}
