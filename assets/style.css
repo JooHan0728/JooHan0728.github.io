@@ -1,0 +1,71 @@
+/* 성주한 교수 홈페이지 — Claude Design 시안(2026.12.11)의 색·글꼴·간격을 그대로 옮김 */
+body{margin:0;background:#FCFCFB}
+a{color:#1F5A7A;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#17191C}
+:focus-visible{outline:2px solid #1F5A7A;outline-offset:3px}
+
+.page{font-family:'IBM Plex Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#17191C;background:#FCFCFB;font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+
+/* 위 띠 */
+.topbar{border-bottom:1px solid #E3E4E6}
+.topbar-in{min-height:64px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 32px}
+.brand{display:flex;align-items:baseline;gap:10px;color:#17191C;text-decoration:none;padding:12px 0}
+.brand-name{font-family:'Noto Serif KR',AppleMyungjo,Batang,serif;font-size:18px;font-weight:700}
+.brand-affil{font-size:14px;color:#5B6068}
+.topbar-r{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px}
+.nav{display:flex;flex-wrap:wrap;gap:0 18px;font-size:14px}
+.nav a{color:#17191C;text-decoration:none;padding:12px 0}
+.nav a:hover{color:#1F5A7A}
+.lang{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:36px;padding:0 14px;box-sizing:border-box;border:1px solid #17191C;border-radius:999px;background:transparent;color:#17191C;font:inherit;font-size:13px;font-weight:600;letter-spacing:0.02em;text-decoration:none;cursor:pointer}
+.lang:hover{background:#17191C;color:#FCFCFB}
+
+/* 머리 */
+.hero{padding:72px 0 56px;display:flex;flex-wrap:wrap;align-items:flex-start;gap:40px 64px}
+.hero-l{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.position{margin:0;font-size:15px;color:#5B6068}
+.hero h1{margin:0;font-family:'Noto Serif KR',AppleMyungjo,Batang,serif;font-size:60px;font-weight:700;line-height:1.15;letter-spacing:-0.01em}
+.intro{margin:0;max-width:660px;font-size:18px;line-height:1.8;text-wrap:pretty}
+.facts{margin:0;display:grid;grid-template-columns:80px minmax(0,1fr);gap:8px 16px;font-size:15px}
+.facts dt{color:#5B6068}
+.facts dd{margin:0}
+.photo{flex:0 0 176px;width:176px;aspect-ratio:3/4;object-fit:cover;object-position:center top}
+
+/* 자격 카드 */
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(176px,100%),1fr));border-top:1px solid #E3E4E6;margin-bottom:8px}
+.cred{padding:20px 20px 28px 0;display:flex;flex-direction:column;gap:2px}
+.cred img{height:40px;width:100%;max-width:150px;object-fit:contain;object-position:left center;margin-bottom:12px}
+.cred-code{font-family:'IBM Plex Mono',Consolas,monospace;font-size:22px;font-weight:500;letter-spacing:0.04em}
+.cred-meta{font-family:'IBM Plex Mono',Consolas,monospace;font-size:13px;color:#5B6068}
+.cred-name{font-size:14px;margin-top:6px}
+
+/* 절 */
+.sec{display:flex;flex-wrap:wrap;gap:20px 48px;padding:56px 0;border-top:1px solid #17191C}
+.sec>h2{flex:1 1 160px;max-width:200px;margin:0;font-family:'Noto Serif KR',AppleMyungjo,Batang,serif;font-size:22px;font-weight:700;line-height:1.4}
+.bd{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:36px}
+.lead{margin:0}
+.h3{margin:0 0 6px;font-size:13px;font-weight:600;color:#5B6068}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:2px 24px;padding:13px 0;border-bottom:1px solid #E3E4E6}
+.row:last-child{border-bottom:none}
+.row strong{font-weight:600}
+.yr{font-family:'IBM Plex Mono',Consolas,monospace;font-size:13.5px;color:#5B6068;padding-top:2px;white-space:nowrap}
+.yrw{white-space:normal}
+.sub{color:#5B6068;font-size:14px}
+.mut{color:#5B6068}
+.panel{display:flex;flex-direction:column;gap:28px}
+.panel.tight{gap:0}
+.yh{display:flex;align-items:baseline;gap:12px;padding:20px 0 6px;border-bottom:1px solid #17191C;font-family:'IBM Plex Mono',Consolas,monospace;font-size:17px;font-weight:500}
+.yh .mut{font-size:13px;font-weight:400}
+.tw{overflow-x:auto}
+.t{width:100%;min-width:640px;border-collapse:separate;border-spacing:0;overflow:clip;font-size:15px}
+.t th{text-align:left;font-weight:500;font-size:13px;color:#5B6068;padding:0 16px 10px 0;border-bottom:1px solid #17191C}
+.t td{padding:14px 16px 14px 0;border-bottom:1px solid #E3E4E6;vertical-align:top;line-height:1.6}
+.t tbody tr:last-child td{border-bottom:none}
+
+.foot{border-top:1px solid #17191C;padding:24px 0 64px;font-family:'IBM Plex Mono',Consolas,monospace;font-size:13px;color:#5B6068}
+
+@media (max-width:560px){
+  .row{grid-template-columns:minmax(0,1fr)}
+  .row>div{overflow-wrap:anywhere}
+  .hero h1{font-size:44px}
+}
