@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>편집 화면 설정</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="admin.css">
+<style>
+.setup{max-width:760px;margin:32px auto 80px;padding:0 20px;display:flex;flex-direction:column;gap:18px}
+.setup h1{font-size:24px}
+.setup ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+.setup code{font-family:'IBM Plex Mono',Consolas,monospace;font-size:13px;background:#EEF0F1;padding:1px 5px;border-radius:4px}
+.setup details summary{cursor:pointer;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<div class="setup">
+<h1>편집 화면 설정</h1>
+<p class="tip">처음 한 번, 그리고 GitHub 토큰이 만료됐을 때 씁니다. 여기 넣은 토큰과 비밀번호는 이 브라우저 안에서만 쓰이고, 저장소에는 암호화한 파일(<code>admin/vault.json</code>) 하나만 올라갑니다.</p>
+
+<div class="card">
+<h3>1. GitHub 토큰 만들기</h3>
+<ol>
+<li>이 홈페이지 저장소를 가진 GitHub 계정으로 로그인한 뒤 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">새 토큰 만들기(Fine-grained token)</a>를 엽니다.</li>
+<li><b>Token name</b>: 아무 이름(예: <code>homepage-editor</code>). <b>Expiration</b>: 1년 이내로 고릅니다.</li>
+<li><b>Repository access</b>: <b>Only select repositories</b> → 이 홈페이지 저장소 하나만 고릅니다.</li>
+<li><b>Permissions → Repository permissions → Contents</b>: <b>Read and write</b>. 다른 권한은 건드리지 않습니다.</li>
+<li><b>Generate token</b>을 누르고 나온 <code>github_pat_…</code> 글자를 복사해 아래 칸에 붙여 넣습니다(그 화면을 닫으면 다시 볼 수 없습니다).</li>
+</ol>
+</div>
+
+<form id="f" class="card" autocomplete="off">
+<h3>2. 저장소와 로그인 정하기</h3>
+<div class="form">
+<label>GitHub 계정 이름<input id="owner" required spellcheck="false"></label>
+<label>저장소 이름<input id="repo" required spellcheck="false"></label>
+<label>가지(branch)<input id="branch" value="main" required spellcheck="false"></label>
+</div>
+<div class="form">
+<label>GitHub 토큰<input id="token" type="password" required spellcheck="false" placeholder="github_pat_…" autocomplete="off"></label>
+</div>
+<div class="form">
+<label>편집 화면 아이디<input id="uid" required spellcheck="false" autocomplete="username"></label>
+<label>비밀번호(10자 이상)<input id="pw" type="password" required autocomplete="new-password"></label>
+<label>비밀번호 한 번 더<input id="pw2" type="password" required autocomplete="new-password"></label>
+</div>
+<p class="tip">이 암호 파일은 저장소에 공개로 올라가므로, 누가 짐작으로 풀지 못하게 <b>12자 이상의 긴 비밀번호</b>(단어 여러 개를 이어 붙인 것 등)를 권합니다. 토큰은 이 저장소 하나만 고칠 수 있게 만들었으니, 혹시 새더라도 다른 저장소나 계정은 건드릴 수 없습니다.</p>
+<details><summary>고급(시험용)</summary>
+<div class="form" style="margin-top:10px"><label>API 주소<input id="api" value="https://api.github.com" spellcheck="false"></label></div>
+</details>
+<div class="acts">
+<button type="submit" class="btn primary" id="go">토큰 확인하고 저장소에 저장</button>
+<button type="button" class="btn" id="dl">파일로만 받기</button>
+</div>
+<p id="out" class="tip" aria-live="polite"></p>
+</form>
+<p class="small"><a href="./">← 편집 화면 로그인</a></p>
+</div>
+<script src="common.js"></script>
+<script src="setup.js"></script>
+</body>
+</html>
