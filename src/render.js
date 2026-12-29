@@ -152,8 +152,9 @@
     (data.sections || []).forEach(function (s) {
       h += '<a href="#' + esc(s.id) + '">' + esc(tx(s.nav || s.title, lang)) + '</a>';
     });
-    h += '</nav><a class="lang" href="' + esc(otherHref) + '" lang="' + other + '" hreflang="' + other + '" aria-label="' + esc(langAria) + '"' +
-      (opts.preview ? ' data-preview-lang="' + other + '"' : '') + '>' + langBtn + '</a></div></div></div>\n';
+    h += '</nav><div class="tb-btns"><a class="lang" href="' + esc(otherHref) + '" lang="' + other + '" hreflang="' + other + '" aria-label="' + esc(langAria) + '"' +
+      (opts.preview ? ' data-preview-lang="' + other + '"' : '') + '>' + langBtn + '</a>' +
+      '<a class="login" href="' + esc(root) + 'admin/" rel="nofollow">' + (lang === 'ko' ? '로그인' : 'Log in') + '</a></div></div></div></div>\n';
 
     h += '<div class="wrap">\n';
     // 머리
